@@ -106,6 +106,8 @@ Use WORKOUT_EXPORT_PROMPT.md in the independent ChatGPT Swimming project. Workou
 
 ## Verification
 
+The December 16–31 batch was replaced with the supplied interval-bearing revision on December 18. All 16 written yardage totals were checked. Source workout lines and send-offs were preserved, while workout titles, source IDs and adaptation notes (including generic breathing and interval disclaimers) were excluded. Four-space indentation and blank lines between blocks were normalized. December 1–15 remains unchanged.
+
 December coverage: 31 unique workouts, December 1–31, 2026, no gaps. Today's December 18 workout is present. The incoming December 16–31 written set totals were independently checked. Presentation and swimming content remain unchanged by deployment preparation; the local-preview footer was removed.
 
 All 13 tests pass locally and in GitHub Actions. Live HTTPS assets and workout JSON match the reviewed local files byte-for-byte. All 31 December dates are present without gaps or duplicates, including December 18 (today at verification). Live browser checks confirmed automatic Eastern-date selection, historical date navigation and direct links, future-date fallback and date-picker maximum, desktop/mobile layout, dark-mode styling, block spacing and aligned mobile wrapping.
