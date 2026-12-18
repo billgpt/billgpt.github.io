@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Backup swimming workouts for our Masters group.">
+  <title>Masters Workouts</title>
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+<main>
+  <header><h1>Masters Workouts</h1></header>
+  <div class="content">
+  <form id="date-form">
+    <label for="date" class="visually-hidden">Workout date · Eastern time</label>
+    <div class="navigation">
+      <button type="button" id="previous" class="day-step" aria-label="Previous day"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></button>
+      <div class="date-control">
+        <span id="selected-date" aria-hidden="true"></span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="5" width="14" height="15" rx="1"/><path d="M8 3v5m8-5v5M5 10h14m-10 3h1m3 0h1m-5 3h1m3 0h1"/></svg>
+        <input type="date" id="date" required min="0001-01-01" aria-describedby="date-message">
+      </div>
+      <button type="button" id="next" class="day-step" aria-label="Next day"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 6 6 6-6 6"/></svg></button>
+    </div>
+  </form>
+  <p id="date-message" class="message" role="status"></p>
+  <section id="result" aria-labelledby="workout-date" aria-busy="false">
+    <h2 id="workout-date" class="visually-hidden"></h2>
+    <div class="workout-heading"><p id="distance"></p><button id="copy" type="button" aria-label="Copy workout" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="8" width="12" height="12" rx="3"/><path d="M8 8V6a3 3 0 0 1 3-3h6a3 3 0 0 1 3 3v6a3 3 0 0 1-3 3h-1"/></svg>Copy</button></div>
+    <p id="metadata"></p>
+    <p id="status" role="status"></p>
+    <button id="retry" type="button" hidden>Try again</button>
+    <div id="workout" hidden></div>
+    <textarea id="manual-copy" readonly hidden aria-label="Complete workout for manual copying" rows="10"></textarea>
+    <p id="copy-status" class="message" role="status"></p>
+    <p id="total" hidden></p>
+  </section>
+  </div>
+  <noscript><p>Please enable JavaScript to select and display a workout.</p></noscript>
+</main>
+</body>
+</html>
