@@ -1,4 +1,4 @@
-name: Publish Masters Workouts
+name: Publish BillGPT
 
 on:
   push:

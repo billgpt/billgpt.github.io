@@ -4,8 +4,8 @@ A buildless static website for informal sharing of backup swimming workouts with
 
 GitHub Pages publication was approved on December 18, 2026.
 
-- Repository: [lding0410/masters-workouts](https://github.com/lding0410/masters-workouts)
-- Website: [BillGPT](https://lding0410.github.io/masters-workouts/)
+- Repository: [billgpt/billgpt.github.io](https://github.com/billgpt/billgpt.github.io)
+- Website: [BillGPT](https://billgpt.github.io/)
 - Source: main branch; deployment: GitHub Actions; HTTPS: required.
 - Initial HTTPS deployment verified on December 18, 2026. The current archive contains 31 workouts for December 1–31, 2026, with no missing dates. Future dates are stored in advance and remain blocked in the date-selection interface.
 
@@ -85,7 +85,7 @@ Validation rejects missing/extra fields, wrong types, invalid calendar dates, du
 
 ## Privacy and deployment
 
-GitHub Pages uses the `Publish Masters Workouts` GitHub Actions workflow on every push to `main`, with manual workflow dispatch also available. The workflow runs all tests and archive checks, prepares the `dist/` allowlist, and deploys the artifact. No paid services or custom domain are used.
+GitHub Pages uses the `Publish BillGPT` GitHub Actions workflow on every push to `main`, with manual workflow dispatch also available. The workflow runs all tests and archive checks, prepares the `dist/` allowlist, and deploys the artifact. No paid services or custom domain are used.
 
 Only eight files are served: index.html, styles.css, app.js, dates.mjs, workout-format.mjs, data/workouts.json, robots.txt and .nojekyll. Build with `node scripts/build-site.mjs`. Documentation, tests, import tools, the prompt template and Git metadata are excluded from the hosted website. The public repository still exposes its reviewed source, documentation, tests and committed history.
 
@@ -114,4 +114,4 @@ HTTPS Copy reports success. The browser automation clipboard returns empty data 
 
 Documentation, prompt template, local tools and Git paths return HTTP 404 from the Pages site. They remain intentionally public in the audited GitHub source repository. Old unpublished history and snapshot refs were purged before the initial push, and generic commit identity avoids exposing local machine identity. Future workouts remain directly readable in the JSON, as intended.
 
-The public display name is BillGPT, including the page title and copied-workout header. The repository and URL remain masters-workouts until a URL change is chosen.
+The public display name is BillGPT, including the page title and copied-workout header. The production repository is billgpt/billgpt.github.io and the public URL is https://billgpt.github.io/.

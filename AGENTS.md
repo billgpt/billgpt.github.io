@@ -37,8 +37,8 @@
 - Maintain WORKOUT_EXPORT_PROMPT.md as the reusable export-format prompt for the independent Swimming project. Do not add generation logic.
 - For future supplied batches: dry-run, inspect content/arithmetic, reject or report conflicts, apply an authorized append/replacement, run tests and archive checks, review the Git diff/privacy, commit and push main, then verify deployment and live data.
 
-- Production repository: `lding0410/masters-workouts`; Pages URL: `https://lding0410.github.io/masters-workouts/`. Push only reviewed changes on main. Never commit credentials or private machine paths.
+- Production repository: `billgpt/billgpt.github.io`; Pages URL: `https://billgpt.github.io/`. Push only reviewed changes on main. Never commit credentials or private machine paths.
 
 - If `gh` is unavailable on PATH, check `~/.local/bin/gh`. Use the configured GitHub credential helper; never print tokens.
 
-- The displayed website name is BillGPT (banner, page title and copied-workout header). Do not rename the repository or change its public URL until the user chooses a new URL.
+- The displayed website name is BillGPT (banner, page title and copied-workout header). The user selected https://billgpt.github.io/ as the free neutral production URL.
