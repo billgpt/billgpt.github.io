@@ -38,3 +38,5 @@
 - For future supplied batches: dry-run, inspect content/arithmetic, reject or report conflicts, apply an authorized append/replacement, run tests and archive checks, review the Git diff/privacy, commit and push main, then verify deployment and live data.
 
 - Production repository: `lding0410/masters-workouts`; Pages URL: `https://lding0410.github.io/masters-workouts/`. Push only reviewed changes on main. Never commit credentials or private machine paths.
+
+- If `gh` is unavailable on PATH, check `~/.local/bin/gh`. Use the configured GitHub credential helper; never print tokens.

@@ -4,10 +4,10 @@ A buildless static website for informal sharing of backup swimming workouts with
 
 GitHub Pages publication was approved on December 18, 2026.
 
-- Repository: https://github.com/lding0410/masters-workouts
-- Website: https://lding0410.github.io/masters-workouts/
+- Repository: [lding0410/masters-workouts](https://github.com/lding0410/masters-workouts)
+- Website: [Masters Workouts](https://lding0410.github.io/masters-workouts/)
 - Source: main branch; deployment: GitHub Actions; HTTPS: required.
-- These endpoints are being configured; live verification is recorded below. The current archive contains 31 workouts for December 1–31, 2026, with no missing dates. Future dates are stored in advance and remain blocked in the date-selection interface.
+- Initial HTTPS deployment verified on December 18, 2026. The current archive contains 31 workouts for December 1–31, 2026, with no missing dates. Future dates are stored in advance and remain blocked in the date-selection interface.
 
 ## Structure
 
@@ -108,4 +108,8 @@ Use WORKOUT_EXPORT_PROMPT.md in the independent ChatGPT Swimming project. Workou
 
 December coverage: 31 unique workouts, December 1–31, 2026, no gaps. Today's December 18 workout is present. The incoming December 16–31 written set totals were independently checked. Presentation and swimming content remain unchanged by deployment preparation; the local-preview footer was removed.
 
-Clipboard copy-format tests preserve complete text and whitespace. Previous browser checks reported successful copy, but the automation virtual clipboard prevented a paste round trip; initial live HTTPS verification will record any continuing limitation here.
+All 13 tests pass locally and in GitHub Actions. Live HTTPS assets and workout JSON match the reviewed local files byte-for-byte. All 31 December dates are present without gaps or duplicates, including December 18 (today at verification). Live browser checks confirmed automatic Eastern-date selection, historical date navigation and direct links, future-date fallback and date-picker maximum, desktop/mobile layout, dark-mode styling, block spacing and aligned mobile wrapping.
+
+HTTPS Copy reports success. The browser automation clipboard returns empty data and a native-editor verification attempt timed out, so a complete clipboard paste round trip could not be confirmed. Automated copy-format tests verify exact workout text and whitespace; this tooling limitation is not evidence of a website copy failure.
+
+Documentation, prompt template, local tools and Git paths return HTTP 404 from the Pages site. They remain intentionally public in the audited GitHub source repository. Old unpublished history and snapshot refs were purged before the initial push, and generic commit identity avoids exposing local machine identity. Future workouts remain directly readable in the JSON, as intended.
