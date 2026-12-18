@@ -33,5 +33,5 @@ export function validateWorkouts(data) {
   return data;
 }
 export function workoutText(item) {
-  return `Masters Workouts\n${dateLabel(item.date)}\n${item.totalDistance} · ${item.pool}\n\n${item.text}`;
+  return `BillGPT\n${dateLabel(item.date)}\n${item.totalDistance} · ${item.pool}\n\n${item.text}`;
 }

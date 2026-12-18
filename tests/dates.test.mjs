@@ -30,7 +30,7 @@ test('validator rejects duplicate dates and missing fields', () => {
 test('copy includes metadata and preserves exact workout whitespace', () => {
   for (const row of rows) {
     const text = workoutText(row);
-    assert.ok(text.startsWith('Masters Workouts\n'));
+    assert.ok(text.startsWith('BillGPT\n'));
     assert.ok(text.includes(row.totalDistance));
     assert.ok(text.includes(row.pool));
     assert.equal(text.slice(text.indexOf('\n\n')+2),row.text);

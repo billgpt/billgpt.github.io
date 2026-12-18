@@ -40,3 +40,5 @@
 - Production repository: `lding0410/masters-workouts`; Pages URL: `https://lding0410.github.io/masters-workouts/`. Push only reviewed changes on main. Never commit credentials or private machine paths.
 
 - If `gh` is unavailable on PATH, check `~/.local/bin/gh`. Use the configured GitHub credential helper; never print tokens.
+
+- The displayed website name is BillGPT (banner, page title and copied-workout header). Do not rename the repository or change its public URL until the user chooses a new URL.
