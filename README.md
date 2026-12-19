@@ -95,6 +95,8 @@ The complete workout JSON, including future dates, is publicly accessible; the U
 
 ## Routine workout publishing
 
+Increment the displayed minor version for every published website or workout-data update, including routine imports (for example, v0.2 to v0.3). Update index.html and the version reference above in the same commit. Local previews and documentation-only changes do not increment the release.
+
 Provide a workouts.json file and ask Codex to import, validate and publish it. No manual terminal steps are required. Codex will:
 
 1. Dry-run append for new dates, or explicitly requested replacement mode; review all prose, metadata, formatting and totals. Reject questionable data rather than silently rewriting swimming content.

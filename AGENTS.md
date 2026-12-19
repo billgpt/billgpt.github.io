@@ -32,6 +32,7 @@
 
 # Publishing
 
+- Increment the visible website version by one minor release for each published site or workout-data update (v0.2 → v0.3 → v0.4, etc.). Update the label in index.html and the version reference in README.md in the same commit. Local previews and documentation-only edits do not consume a release number.
 - Deploy through GitHub Pages using the main-branch GitHub Actions workflow. Keep free GitHub hosting; no custom domain or paid services.
 - Build with `node scripts/build-site.mjs`; only the explicit public-file allowlist goes into dist/. Never host the repository root or private source inputs.
 - Maintain WORKOUT_EXPORT_PROMPT.md as the reusable export-format prompt for the independent Swimming project. Do not add generation logic.
