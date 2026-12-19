@@ -37,9 +37,9 @@ Tests cover Eastern midnight/DST, calendar boundaries, strict records, duplicate
 
 ## Behavior and presentation
 
-Today uses America/New_York and the device clock. The date control shows the full weekday and date. Date selection and previous/next arrows load immediately and update `?date=YYYY-MM-DD`. Browser back/forward restores dates. Invalid/future URLs fall back to today. Future selection is blocked; missing dates show a friendly message and failed requests have a retry button. Date bounds refresh on focus and every 30 seconds; a displayed workout stays stable across midnight. The banner includes the website version (v0.2), maintained in index.html.
+Today uses America/New_York and the device clock. The date control shows the full weekday and date. Date selection and previous/next arrows load immediately and update `?date=YYYY-MM-DD`. Browser back/forward restores dates. Invalid/future URLs fall back to today. Future selection is blocked; missing dates show a friendly message and failed requests have a retry button. Date bounds refresh on focus and every 30 seconds; a displayed workout stays stable across midnight. The banner includes the website version (v0.3), maintained in index.html.
 
-The existing design uses a single rounded panel, blue header, centered date and calendar control, prominent total distance and adjacent Copy button. It automatically follows the device's light/dark preference. Workouts have compact line spacing and larger gaps between blank-line-separated blocks. Lines introducing more-indented content are bolded as functional labels. Indentation margins keep mobile continuation lines aligned. No sections are mandatory and no headings are invented by the renderer.
+The existing design uses a single rounded panel, blue header, centered date and calendar control, prominent total distance and adjacent Copy button. The distance appears once above the workout; the panel ends after the workout text. It automatically follows the device's light/dark preference. Workouts have compact line spacing and larger gaps between blank-line-separated blocks. Lines introducing more-indented content are bolded as functional labels. Indentation margins keep mobile continuation lines aligned. No sections are mandatory and no headings are invented by the renderer.
 
 ## Four-field JSON format
 

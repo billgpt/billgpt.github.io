@@ -10,7 +10,7 @@
 
 - Use America/New_York for today, including DST. Block future dates through every interface and dated URL; future JSON records may still be publicly hosted.
 - Date-picker and previous/next changes load immediately and update the shareable URL. Keep copy, browser history, missing-workout and retry states. No Show workout, Back to today or separate permalink controls.
-- Preserve the preferred rounded panel, muted blue header, centered date with chevrons/calendar, prominent distance and adjacent Copy button. Use sans-serif type, automatic light/dark mode, mobile-first responsive layout and accessible controls. No tagline, sharing footer, decoration or animation.
+- Preserve the preferred rounded panel, muted blue header, centered date with chevrons/calendar, prominent distance and adjacent Copy button. Display total distance once above the workout; end the panel after the workout text. Use sans-serif type, automatic light/dark mode, mobile-first responsive layout and accessible controls. No tagline, footer, decoration or animation.
 - Use four spaces per indentation level and blank lines between distinct training blocks. Keep related repetitions and instructions together. Wrap lines at their indentation; use compact line spacing and larger block gaps.
 - Bold existing functional labels introducing indented content. Do not impose mandatory headings or sections. Keep copied output as the original plain-text data, including blank lines and indentation.
 

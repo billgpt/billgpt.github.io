@@ -20,7 +20,7 @@ async function show(updateUrl = true) {
   const date = $('date').value;
   const id = ++request;
   current = null;
-  $('workout').hidden = $('copy').hidden = $('total').hidden = $('retry').hidden = true;
+  $('workout').hidden = $('copy').hidden = $('retry').hidden = true;
   $('metadata').textContent = $('distance').textContent = $('status').textContent = $('copy-status').textContent = '';
   $('result').setAttribute('aria-busy', 'false');
   if (!validDate(date) || date > easternToday()) {
@@ -33,7 +33,6 @@ async function show(updateUrl = true) {
   $('workout-date').textContent = dateLabel(date);
   $('metadata').textContent = '';
   $('distance').textContent = '';
-  $('total').hidden = true;
   $('workout').hidden = $('copy').hidden = true;
   $('status').textContent = 'Loading workout…';
   $('result').setAttribute('aria-busy', 'true');
@@ -53,8 +52,6 @@ async function show(updateUrl = true) {
     $('status').textContent = '';
     $('distance').textContent = current.totalDistance;
     $('metadata').textContent = current.pool;
-    $('total').textContent = `Total: ${current.totalDistance}`;
-    $('total').hidden = false;
     const blocks = workoutBlocks(current.text).map(lines => {
       const block = document.createElement('div');
       block.className = 'workout-set';
