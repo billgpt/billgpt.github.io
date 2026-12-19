@@ -37,7 +37,7 @@ Tests cover Eastern midnight/DST, calendar boundaries, strict records, duplicate
 
 ## Behavior and presentation
 
-Today uses America/New_York and the device clock. The date control shows the full weekday and date. Date selection and previous/next arrows load immediately and update `?date=YYYY-MM-DD`. Browser back/forward restores dates. Invalid/future URLs fall back to today. Future selection is blocked; missing dates show a friendly message and failed requests have a retry button. Date bounds refresh on focus and every 30 seconds; a displayed workout stays stable across midnight. The banner includes the website version (v0.3), maintained in index.html.
+Today uses America/New_York and the device clock. The date control shows the full weekday and date. Date selection and previous/next arrows load immediately and update `?date=YYYY-MM-DD`. Browser back/forward restores dates. Invalid/future URLs fall back to today. Future selection is blocked; missing dates show a friendly message and failed requests have a retry button. Date bounds refresh on focus and every 30 seconds; a displayed workout stays stable across midnight. The banner includes the website version (v0.4), maintained in index.html, with matching stylesheet and script URL version parameters to avoid stale cached files.
 
 The existing design uses a single rounded panel, blue header, centered date and calendar control, prominent total distance and adjacent Copy button. The distance appears once above the workout; the panel ends after the workout text. It automatically follows the device's light/dark preference. Workouts have compact line spacing and larger gaps between blank-line-separated blocks. Lines introducing more-indented content are bolded as functional labels. Indentation margins keep mobile continuation lines aligned. No sections are mandatory and no headings are invented by the renderer.
 
@@ -95,7 +95,7 @@ The complete workout JSON, including future dates, is publicly accessible; the U
 
 ## Routine workout publishing
 
-Increment the displayed minor version for every published website or workout-data update, including routine imports (for example, v0.2 to v0.3). Update index.html and the version reference above in the same commit. Local previews and documentation-only changes do not increment the release.
+Increment the displayed minor version for every published website or workout-data update, including routine imports (for example, v0.2 to v0.3). Update the banner label and CSS/script URL version parameters in index.html and the version reference above in the same commit. Local previews and documentation-only changes do not increment the release.
 
 Provide a workouts.json file and ask Codex to import, validate and publish it. No manual terminal steps are required. Codex will:
 
