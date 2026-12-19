@@ -5,7 +5,7 @@ import { contentIssues } from '../data-management.mjs';
 
 const root = new URL('../',import.meta.url);
 const output = new URL('dist/',root);
-export const publicFiles = ['index.html','styles.css','app.js','dates.mjs','workout-format.mjs','data/workouts.json','robots.txt','.nojekyll'];
+export const publicFiles = ['index.html','styles.css','app.js', 'freestyle.js','dates.mjs','workout-format.mjs','data/workouts.json','robots.txt','.nojekyll'];
 const rows = validateWorkouts(JSON.parse(await readFile(new URL('data/workouts.json',root),'utf8')));
 const issues=contentIssues(rows);
 if(issues.length) throw new Error(issues.join('\n'));

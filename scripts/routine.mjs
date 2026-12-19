@@ -48,7 +48,7 @@ export function releaseFiles(html, readme) {
     const version = html.match(/class="version">v(0\.\d+)</)?.[1];
     if (!version) throw new Error('Visible release version not found.');
     const next = `0.${Number(version.split('.')[1]) + 1}`;
-    if (html.split(`?v=${version}"`).length !== 3 || readme.split(`(v${version})`).length !== 2) throw new Error('Release version references disagree.');
+    if (html.split(`?v=${version}"`).length !== 4 || readme.split(`(v${version})`).length !== 2) throw new Error('Release version references disagree.');
     return [html.replaceAll(`?v=${version}"`, `?v=${next}"`).replace(`>v${version}<`, `>v${next}<`), readme.replace(`(v${version})`, `(v${next})`)];
 }
 function cleanCheckout() {
@@ -122,7 +122,7 @@ async function main() {
         atomic('README.md', readme);
         run(process.execPath, ['--test', ...readdirSync(resolve(root, 'tests')).filter(name => name.endsWith('.test.mjs')).map(name => `tests/${name}`)]);
         run(process.execPath, ['scripts/workouts.mjs', 'check']);
-        for (const name of ['app.js', 'dates.mjs', 'data-management.mjs', 'workout-format.mjs', ...readdirSync(resolve(root, 'scripts')).filter(name => name.endsWith('.mjs')).map(name => `scripts/${name}`)]) run(process.execPath, ['--check', name]);
+        for (const name of ['app.js', 'freestyle.js', 'dates.mjs', 'data-management.mjs', 'workout-format.mjs', ...readdirSync(resolve(root, 'scripts')).filter(name => name.endsWith('.mjs')).map(name => `scripts/${name}`)]) run(process.execPath, ['--check', name]);
         // The publication test already builds and verifies the public-file allowlist.
         if (git('rev-parse', 'HEAD') !== head) throw new Error('HEAD changed during validation.');
         const changed = git('diff', '--name-only').split('\n').sort();

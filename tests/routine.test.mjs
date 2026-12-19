@@ -21,16 +21,16 @@ test('static prompt fills only missing contiguous ranges; no workout description
     assert.match(promptForDates([], template, '2026-12-01', '2026-12-01'), /2026-12-01–2026-12-01/);
 });
 test('release references advance together and mismatches fail', () => {
-    const html = '<link href="styles.css?v=0.9"><script src="app.js?v=0.9"></script><span class="version">v0.9</span>';
+    const html = '<link href="styles.css?v=0.9"><script src="app.js?v=0.9"></script><script src="freestyle.js?v=0.9"></script><span class="version">v0.9</span>';
     const [next, readme] = releaseFiles(html, 'version (v0.9)');
-    assert.equal((next.match(/0\.10/g) || []).length, 3);
+    assert.equal((next.match(/0\.10/g) || []).length, 4);
     assert.equal(readme, 'version (v0.10)');
     assert.throws(() => releaseFiles(html, 'version (v0.8)'), /disagree/);
 });
 function fixture(t, failing = false) {
     const dir = mkdtempSync(resolve(tmpdir(), 'workout-routine-'));
     t.after(() => rmSync(dir, { recursive: true, force: true }));
-    for (const name of ['scripts', 'dates.mjs', 'data-management.mjs', 'workout-format.mjs', 'app.js', 'styles.css', 'index.html', 'README.md', 'WORKOUT_EXPORT_PROMPT.md', 'robots.txt', '.nojekyll', '.gitignore']) cpSync(new URL(name, source), resolve(dir, name), { recursive: true });
+    for (const name of ['scripts', 'dates.mjs', 'data-management.mjs', 'workout-format.mjs', 'app.js', 'freestyle.js', 'styles.css', 'index.html', 'README.md', 'WORKOUT_EXPORT_PROMPT.md', 'robots.txt', '.nojekyll', '.gitignore']) cpSync(new URL(name, source), resolve(dir, name), { recursive: true });
     mkdirSync(resolve(dir, 'data'));
     mkdirSync(resolve(dir, 'tests'));
     writeFileSync(resolve(dir, 'tests/check.test.mjs'), failing ? 'throw new Error("test failure");' : 'import test from "node:test"; test("fixture", () => {});');

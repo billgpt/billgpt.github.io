@@ -13,6 +13,7 @@ GitHub Pages publication was approved on December 18, 2026.
 
 - `index.html`, `styles.css` — accessible page and responsive light/dark styling.
 - `app.js` — date navigation, safe rendering, loading, copying and retry behavior.
+- `freestyle.js` — original four-pose freestyle artwork and banner motion.
 - `dates.mjs` — Eastern dates, strict record validation and plain-text copy formatting.
 - `workout-format.mjs` — blank-line grouping, indentation and existing heading detection.
 - `data/workouts.json` — publication-ready workout archive.
@@ -34,11 +35,13 @@ node scripts/workouts.mjs check
 node --check app.js
 ```
 
+The banner uses the rounded freestyle swimmer at 85% of its original size. The pixel-art alternative is available only locally with `?swimmer=pixel`. Click or tap the lane, or focus it and press Space, to pause or resume. Reduced-motion preferences start the swimmer paused. Check both directions and the outward breath once per full cycle at narrow and wide widths.
+
 Tests cover Eastern midnight/DST, calendar boundaries, strict records, duplicates, batch modes, metadata screening, gap reports, formatting and exact copy text. Browser checks should cover date selection and history, empty/error states, mobile wrapping, heading weight and clipboard paste. Clipboard requires HTTPS or localhost. If access fails, a read-only text field offers the complete original copy text for manual copying, preserving indentation and metadata.
 
 ## Behavior and presentation
 
-Today uses America/New_York and the device clock. The date control shows the full weekday and date. Date selection and previous/next arrows load immediately and update `?date=YYYY-MM-DD`. Browser back/forward restores dates. Invalid URLs and public future-date URLs fall back to today. Future selection is blocked on the public site. The loopback-hosted local preview allows future dates for review; missing dates show a friendly message and failed requests have a retry button. Date bounds refresh on focus and every 30 seconds; a displayed workout stays stable across midnight. The banner includes the website version (v0.5), maintained in index.html, with matching stylesheet and script URL version parameters to avoid stale cached files.
+Today uses America/New_York and the device clock. The date control shows the full weekday and date. Date selection and previous/next arrows load immediately and update `?date=YYYY-MM-DD`. Browser back/forward restores dates. Invalid URLs and public future-date URLs fall back to today. Future selection is blocked on the public site. The loopback-hosted local preview allows future dates for review; missing dates show a friendly message and failed requests have a retry button. Date bounds refresh on focus and every 30 seconds; a displayed workout stays stable across midnight. The banner includes the website version (v0.6), maintained in index.html, with matching stylesheet and script URL version parameters to avoid stale cached files.
 
 The existing design uses a single rounded panel, blue header, centered date and calendar control, prominent total distance and adjacent Copy button. The distance appears once above the workout; the panel ends after the workout text. It automatically follows the device's light/dark preference. Workouts have compact line spacing and larger gaps between blank-line-separated blocks. Lines introducing more-indented content are bolded as functional labels. Indentation margins keep mobile continuation lines aligned. No sections are mandatory and no headings are invented by the renderer.
 
