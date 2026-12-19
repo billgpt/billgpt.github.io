@@ -7,7 +7,7 @@ GitHub Pages publication was approved on December 18, 2026.
 - Repository: [billgpt/billgpt.github.io](https://github.com/billgpt/billgpt.github.io)
 - Website: [BillGPT](https://billgpt.github.io/)
 - Source: main branch; deployment: GitHub Actions; HTTPS: required.
-- Initial HTTPS deployment verified on December 18, 2026. The current archive contains 31 workouts for December 1–31, 2026, with no missing dates. Future dates are stored in advance and remain blocked in the date-selection interface.
+- Initial HTTPS deployment verified on December 18, 2026. At initial verification the archive contained 31 workouts for December 1–31, 2026, with no missing dates. Future dates are stored in advance and remain blocked in the date-selection interface.
 
 ## Structure
 
@@ -16,7 +16,8 @@ GitHub Pages publication was approved on December 18, 2026.
 - `dates.mjs` — Eastern dates, strict record validation and plain-text copy formatting.
 - `workout-format.mjs` — blank-line grouping, indentation and existing heading detection.
 - `data/workouts.json` — publication-ready workout archive.
-- `data-management.mjs`, `scripts/workouts.mjs` — local batch validation, merging and gap reports; no workout generation.
+- `data-management.mjs`, `scripts/workouts.mjs` — shared batch validation, merging and gap reports; no workout generation.
+- `scripts/routine.mjs` — static prompt date substitution and guarded routine publication.
 - `tests/*.test.mjs` — Node tests, without third-party libraries.
 - `robots.txt`, `.nojekyll` — indexing discouragement and buildless hosting support.
 - `AGENTS.md` — persistent project requirements.
@@ -25,7 +26,7 @@ GitHub Pages publication was approved on December 18, 2026.
 
 ## Local preview and tests
 
-Codex runs the preview for you at <http://127.0.0.1:8001/?date=2026-12-12>. The server command, for reference, is `python3 -m http.server 8001 --bind 127.0.0.1`. Reload after changes. Module imports and JSON loading require HTTP rather than opening index.html directly.
+Codex runs the preview for you at <http://127.0.0.1:8001/?date=2026-12-12>. Build first with `node scripts/build-site.mjs`; the server command is `python3 -m http.server 8001 --bind 127.0.0.1 --directory dist`. Serve only the public allowlist, including locally. Reload after changes. Module imports and JSON loading require HTTP rather than opening index.html directly.
 
 ```sh
 node --test tests/*.test.mjs
@@ -79,9 +80,9 @@ node scripts/workouts.mjs replace-dates /path/to/batch.json
 node scripts/workouts.mjs replace-all /path/to/batch.json
 ```
 
-After reviewing a dry run and the incoming prose, repeat the import command with `--write` to apply it. Review the Git diff and rerun tests. Duplicate dates within any batch are always rejected, including replacement modes. Append never overwrites. Missing dates are reported, not generated or treated as fatal errors. For an empty archive supply `--from` to establish an audit start date.
+For exceptional manual imports, review the dry run and repeat with `--write` to apply it. Routine publication uses the command below. Review the Git diff and rerun tests. Duplicate dates within any batch are always rejected, including replacement modes. Append never overwrites. Missing dates are reported, not generated or treated as fatal errors. For an empty archive supply `--from` to establish an audit start date.
 
-Validation rejects missing/extra fields, wrong types, invalid calendar dates, duplicate dates, wrong pool configuration and malformed distance text. Import screening also rejects tabs, carriage returns, indentation outside four-space multiples and common internal/source markers. This is a conservative heuristic: it may flag legitimate source-like prose, and cannot reliably detect every joke, invented label or paraphrased private reference. Review all text before applying; edit the external source only with authorization. Distance arithmetic, training suitability and swimming-content accuracy remain independent responsibilities.
+Validation rejects missing/extra fields, wrong types, invalid calendar dates, duplicate dates, wrong pool configuration and malformed distance text. Import screening also rejects tabs, carriage returns, indentation outside four-space multiples and common internal/source markers. This is a conservative heuristic: it may flag legitimate source-like prose, and cannot reliably detect every joke, invented label or paraphrased private reference. The independent Swimming project must review content before export; investigate flagged input and edit the external source only with authorization. Distance arithmetic, training suitability and swimming-content accuracy remain independent responsibilities.
 
 ## Privacy and deployment
 
@@ -99,16 +100,47 @@ Implement and verify website changes and workout imports locally first. Multiple
 
 Increment the displayed minor version once per approved publication, including routine workout imports (for example, v0.4 to v0.5). Update the banner label and CSS/script URL version parameters in index.html and the version reference above in the same commit. Local previews and documentation-only changes do not increment the release.
 
-Provide a workouts.json file and ask Codex to import and validate it. No manual terminal steps are required. Codex will:
+### Optimized routine commands
 
-1. Dry-run append for new dates, or explicitly requested replacement mode; review all prose, metadata, formatting and totals. Reject questionable data rather than silently rewriting swimming content.
-2. Apply the reviewed batch, run all tests and archive checks, report gaps/duplicates and whether today's workout exists, and check the static artifact/privacy.
-3. Provide a local preview for review and accumulate further requested changes. When the user explicitly requests publication, finalize the release, run final checks, commit and push `main`; GitHub Actions automatically deploys after checks pass.
-4. Verify the live deployment and data, then report the website URL and any limitations.
+Ask “give me the generation prompt through January 7, 2027” or attach workouts.json and ask “publish it.” Codex runs the commands; no terminal work is required from you.
 
-Use WORKOUT_EXPORT_PROMPT.md in the independent ChatGPT Swimming project. Workout generation remains entirely outside this repository. Archive updates are ordinary Git commits; revert a bad update and push the revert to roll back.
+```sh
+# Return the static export prompt with only missing date ranges substituted.
+node scripts/routine.mjs prompt 2027-01-07
 
-## Verification
+# Validate without writing, committing or contacting GitHub.
+node scripts/routine.mjs import /path/to/workouts.json
+
+# Explicit publication: validate, merge, test, bump release, commit, push, check deployment.
+node scripts/routine.mjs import /path/to/workouts.json --publish
+
+# Only with explicit authorization to replace matching dates.
+node scripts/routine.mjs import /path/to/workouts.json --replace-dates --publish
+
+# Require additional coverage; default covers earliest archive date through today/latest entry.
+node scripts/routine.mjs import /path/to/workouts.json --through 2027-01-07 --publish
+
+# Check a pending deployment without importing or creating another release.
+node scripts/routine.mjs status FULL_COMMIT_SHA
+```
+
+Keep incoming files outside the repository. Publishing requires a clean `main`, the expected production remote, and HEAD equal to fetched origin/main. Untracked files, staged edits and unpublished development commits stop the command. The tooling is active locally immediately; installing it requires no website publication or version bump. If local tooling commits have not yet been synchronized to GitHub, the publication guard will stop a future release until those commits are explicitly reviewed and synchronized. Website changes still require their own review. The prompt command reads dates programmatically, emits no historical descriptions and repeats the unchanged template for each contiguous gap. An empty archive requires `prompt THROUGH --from START`.
+
+The routine reuses `prepareBatch`, `validateWorkouts`, `contentIssues`, `missingDates`, the existing Node suite, archive check and allowlisted build test. All historical records and incoming text strings survive unchanged; only explicitly requested matching-date replacement is supported. Gaps are fatal in this pipeline, even though the lower-level import tool only reports them. Duplicate dates, invalid records, suspicious metadata and bad indentation stop publication. No model reviews or rewrites the JSON. The release updates only data/workouts.json, the three index.html version references and README's version reference.
+
+Precommit failures restore the three release files and unstage them. A failed/uncertain push retains the local commit for investigation; never rerun the import to recover it. Deployment may still be pending when the command returns. Use `status` with that commit to confirm Actions success and byte-for-byte live archive/HTML agreement. Live caches may require a later status retry. No force pushes or automatic reset of existing history occur. Avoid concurrent edits while the release command runs.
+
+Eliminated routine work: prompt rewriting, historical-text loading for date discovery, model-by-model prose review, large JSON diffs, repeated repository/history audits, browser/visual/clipboard testing and hand-edited documentation. Tests, schema/format/privacy screening, gap checks, exact string preservation, clean-tree/remote guards and deployment verification remain. Deeper investigation happens on failure or relevant code changes. The one automatic README version update preserves the existing release policy. No quota savings percentage is guaranteed.
+
+Limitations: free-form workout arithmetic, training suitability and subtle jokes/private references cannot be reliably validated by existing deterministic heuristics. The independent Swimming project must check these before export, as required by the unchanged template. This pipeline does not generate workouts or claim automated semantic quality assurance. Privacy protection relies on the audited repository baseline, metadata screening, the public-file allowlist and blocking unrelated changes; uncertain provenance requires deeper review.
+
+Use WORKOUT_EXPORT_PROMPT.md only in the independent ChatGPT Swimming project. Archive updates remain ordinary Git commits; review and publish a revert to roll back.
+
+## Routine pipeline verification
+
+All 20 Node tests pass, including disposable-repository checks for conflicts, gaps, unrelated/staged changes, wrong branch/remote, unpublished commits, precommit rollback, exact text preservation and intended-file commits. Network push is stubbed in tests. Archive and syntax checks pass; the existing 31 December workouts and website version are unchanged. Real publication and live deployment of the new pipeline have not been exercised during local implementation review.
+
+## Historical verification (December 18, 2026)
 
 The December 16–31 batch was replaced with the supplied interval-bearing revision on December 18. All 16 written yardage totals were checked. Source workout lines and send-offs were preserved, while workout titles, source IDs and adaptation notes (including generic breathing and interval disclaimers) were excluded. Four-space indentation and blank lines between blocks were normalized. December 1–15 remains unchanged.
 

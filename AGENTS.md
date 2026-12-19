@@ -19,9 +19,9 @@
 - Use exactly four fields in each `data/workouts.json` record: date, totalDistance, pool and text. All workouts are short course yards (25-yard pool).
 - Published text contains only swimming instructions, functional set labels, intervals, equipment requirements, training cues and yardage. Exclude workout titles, quips, jokes, invented names, source identifiers, provenance, generation rationale and internal validation commentary.
 - Generation should supply compliant formatting. Repository checks are a second check, not a generator or automatic content editor.
-- Use `node scripts/workouts.mjs` for checking, appending, replacing dates or replacing the entire archive. Dry-run and review before --write. Reject duplicates, malformed records, bad indentation and suspected internal metadata. Report archive gaps.
-- Never silently remove, rewrite or correct swimming content during import. Reject or flag questionable prose for review; apply only explicitly authorized content changes. Heuristics cannot reliably identify every joke or invented label, so manually review batches.
-- Before publication audit all repository files, commit history and tool snapshot refs for private material. Keep credentials, local environment files and dependencies out of Git. Preserve search-indexing discouragement; it is not access control.
+- Use `node scripts/workouts.mjs` for checking, appending, replacing dates or replacing the entire archive. Dry-run before --write; routine publishing uses scripts/routine.mjs and its programmatic preflight. Reject duplicates, malformed records, bad indentation and suspected internal metadata. Report archive gaps.
+- Never silently remove, rewrite or correct swimming content during import. Reject or flag questionable prose for review; apply only explicitly authorized content changes. Heuristics cannot reliably identify every joke or invented label, so generation must check content before export; investigate flagged input rather than rewriting it. Routine data publishing follows the bounded checks below.
+- For website/deployment changes, audit changed files and newly introduced history/refs for private material; perform a comprehensive audit when provenance is uncertain. Routine data-only publication uses the already audited baseline and strict clean-checkout/remote checks below. Keep credentials, local environment files and dependencies out of Git. Preserve search-indexing discouragement; it is not access control.
 
 # Development and verification
 
@@ -36,10 +36,23 @@
 - Deploy through GitHub Pages using the main-branch GitHub Actions workflow. Keep free GitHub hosting; no custom domain or paid services.
 - Build with `node scripts/build-site.mjs`; only the explicit public-file allowlist goes into dist/. Never host the repository root or private source inputs.
 - Maintain WORKOUT_EXPORT_PROMPT.md as the reusable export-format prompt for the independent Swimming project. Do not add generation logic.
-- For future supplied batches: dry-run, inspect content/arithmetic, reject or report conflicts, apply an authorized append/replacement, run tests and archive checks, review the Git diff/privacy, and leave a local preview. When the user explicitly requests publication of the reviewed changes, finalize the release, commit and push main, then verify deployment and live data.
+- For routine supplied batches use the routine workflow below. For website changes or exceptional imports, inspect the relevant changes, run checks and leave a local preview. Publish only on explicit request.
 
 - Production repository: `billgpt/billgpt.github.io`; Pages URL: `https://billgpt.github.io/`. Push only reviewed changes on main. Never commit credentials or private machine paths.
 
 - If `gh` is unavailable on PATH, check `~/.local/bin/gh`. Use the configured GitHub credential helper; never print tokens.
 
 - The displayed website name is BillGPT (banner, page title and copied-workout header). The user selected https://billgpt.github.io/ as the free neutral production URL.
+
+# Routine data publishing (overrides general development workflow for data-only requests)
+
+- Routine scripts and instructions are local project tooling, active immediately without website publication or a version bump. Do not push or deploy merely to install/update tooling.
+
+- A request to publish an attached JSON batch authorizes the routine command to validate, import, increment the release, commit and push that batch. A request to import without publishing authorizes only a dry run; do not infer publication.
+- For a generation prompt through a date, run `node scripts/routine.mjs prompt YYYY-MM-DD`. Return its output verbatim. The static WORKOUT_EXPORT_PROMPT.md is never rewritten or reasoned about routinely. For an empty archive supply `--from YYYY-MM-DD`. Multiple gaps produce one unchanged template per contiguous missing range. Never load historical descriptions into model context to find dates.
+- Keep attachments outside the repository. Run `node scripts/routine.mjs import /path/to/workouts.json --publish` for an explicitly requested publication. Append is the default. Add `--replace-dates` only when replacement is explicitly authorized; whole-archive replacement remains an exceptional development task. Optional `--through YYYY-MM-DD` requires coverage at least through that date. Without `--publish` this command is a validation-only dry run.
+- Execute established scripts; do not reimplement their logic, use subagents, reread the repository/history, manually review each workout, print workout text or large JSON diffs. Generation checks arithmetic and swimming quality; deterministic repository screening is a second check with documented limits. Never silently edit swimming content.
+- The command rejects validation failures, date collisions, coverage gaps, dirty checkout, an unexpected remote, or local commits not already on origin/main. It preserves historical records, stages only the archive and mechanical release references, runs existing tests/archive/syntax/public-file checks, then commits and pushes. Pending website changes must be reviewed/published separately; never bypass this guard to bundle unrelated changes.
+- Do not repeat browser/visual/clipboard tests, comprehensive history audits or documentation edits for data-only releases. README's version substitution is automatic. Investigate further only on failure or when relevant website, workflow, validation or documentation files change.
+- If deployment is pending, run `node scripts/routine.mjs status FULL_COMMIT_SHA` to check Actions and compare live data/version. Do not reimport after a commit or uncertain push. Resolve failed checks or push/deployment failures before continuing.
+- Routine final responses contain only imported date coverage, workout count, validation status, commit and deployment status. Never claim completion while deployment remains pending. There is no promised Codex quota reduction percentage.
