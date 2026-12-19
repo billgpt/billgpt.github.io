@@ -1,13 +1,15 @@
 import { workoutBlocks } from './workout-format.mjs';
 import { easternToday, validDate, shiftDate, dateLabel, validateWorkouts, workoutText } from './dates.mjs';
 const $ = id => document.getElementById(id);
+const localPreview = ['localhost', '127.0.0.1', '[::1]'].includes(location.hostname);
+const latestDate = () => localPreview ? '9999-12-31' : easternToday();
 let current = null;
 let request = 0;
 function syncNavigation() {
-  const today = easternToday();
-  $('date').max = today;
+  const latest = latestDate();
+  $('date').max = latest;
   $('selected-date').textContent = validDate($('date').value) ? dateLabel($('date').value).replace(', ', ' ') : 'Select date';
-  $('next').disabled = !validDate($('date').value) || $('date').value >= today;
+  $('next').disabled = !validDate($('date').value) || $('date').value >= latest;
   $('previous').disabled = !validDate($('date').value) || $('date').value <= '0001-01-01';
 }
 function select(value, updateUrl = true) {
@@ -23,8 +25,8 @@ async function show(updateUrl = true) {
   $('workout').hidden = $('copy').hidden = $('retry').hidden = true;
   $('metadata').textContent = $('distance').textContent = $('status').textContent = $('copy-status').textContent = '';
   $('result').setAttribute('aria-busy', 'false');
-  if (!validDate(date) || date > easternToday()) {
-    $('date-message').textContent = 'Choose today or an earlier date.';
+  if (!validDate(date) || date > latestDate()) {
+    $('date-message').textContent = localPreview ? 'Choose a valid date.' : 'Choose today or an earlier date.';
     return;
   }
   $('manual-copy').hidden = true;
@@ -46,7 +48,7 @@ async function show(updateUrl = true) {
     if (id !== request) return;
     current = workouts.find(workout => workout.date === date) || null;
     if (!current) {
-      $('status').textContent = 'No workout is available for this date. Try an earlier day.';
+      $('status').textContent = localPreview ? 'No workout is available for this date.' : 'No workout is available for this date. Try an earlier day.';
       return;
     }
     $('status').textContent = '';
@@ -80,7 +82,7 @@ async function show(updateUrl = true) {
 function fromLocation() {
   const requested = new URL(location.href).searchParams.get('date');
   const today = easternToday();
-  const acceptable = requested && validDate(requested) && requested <= today;
+  const acceptable = requested && validDate(requested) && requested <= latestDate();
   select(acceptable ? requested : today, false);
   if (!acceptable) {
     const url = new URL(location.href);
@@ -93,7 +95,7 @@ $('date-form').addEventListener('submit', event => { event.preventDefault(); sho
 $('date').addEventListener('click', () => { try { $('date').showPicker(); } catch { /* Native date editing remains available. */ } });
 $('date').addEventListener('change', () => select($('date').value));
 $('previous').addEventListener('click', () => select(shiftDate($('date').value, -1)));
-$('next').addEventListener('click', () => { const next = shiftDate($('date').value, 1); if (next <= easternToday()) select(next); });
+$('next').addEventListener('click', () => { const next = shiftDate($('date').value, 1); if (next <= latestDate()) select(next); });
 $('retry').addEventListener('click', () => show());
 $('copy').addEventListener('click', async () => {
   if (!current) return;

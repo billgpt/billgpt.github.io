@@ -8,7 +8,7 @@
 
 # Website behavior and presentation
 
-- Use America/New_York for today, including DST. Block future dates through every interface and dated URL; future JSON records may still be publicly hosted.
+- Use America/New_York for today, including DST. On the public site, block future dates through every interface and dated URL; future JSON records may still be publicly hosted. Allow future dates in the loopback-hosted local preview for developer review.
 - Date-picker and previous/next changes load immediately and update the shareable URL. Keep copy, browser history, missing-workout and retry states. No Show workout, Back to today or separate permalink controls.
 - Preserve the preferred rounded panel, muted blue header, centered date with chevrons/calendar, prominent distance and adjacent Copy button. Display total distance once above the workout; end the panel after the workout text. Use sans-serif type, automatic light/dark mode, mobile-first responsive layout and accessible controls. No tagline, footer, decoration or animation.
 - Use four spaces per indentation level and blank lines between distinct training blocks. Keep related repetitions and instructions together. Wrap lines at their indentation; use compact line spacing and larger block gaps.
