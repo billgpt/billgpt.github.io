@@ -6,7 +6,7 @@ let request = 0;
 function syncNavigation() {
   const today = easternToday();
   $('date').max = today;
-  $('selected-date').textContent = validDate($('date').value) ? dateLabel($('date').value).replace(/^[^,]+, /, '') : 'Select date';
+  $('selected-date').textContent = validDate($('date').value) ? dateLabel($('date').value).replace(', ', ' ') : 'Select date';
   $('next').disabled = !validDate($('date').value) || $('date').value >= today;
   $('previous').disabled = !validDate($('date').value) || $('date').value <= '0001-01-01';
 }
