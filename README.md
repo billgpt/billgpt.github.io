@@ -93,15 +93,17 @@ Before the first public push the repository is audited and the unpublished histo
 
 The complete workout JSON, including future dates, is publicly accessible; the UI restriction is not access control. The noindex meta tag discourages indexing. robots.txt also disallows crawling when served at a domain root; a GitHub project site cannot control the owner's domain-root robots file.
 
-## Routine workout publishing
+## Local review and publishing
 
-Increment the displayed minor version for every published website or workout-data update, including routine imports (for example, v0.2 to v0.3). Update the banner label and CSS/script URL version parameters in index.html and the version reference above in the same commit. Local previews and documentation-only changes do not increment the release.
+Implement and verify website changes and workout imports locally first. Multiple changes can accumulate in local Git commits and be reviewed together at <http://127.0.0.1:8001/>. Codex only pushes to the production repository when the user explicitly requests publication of the reviewed changes.
 
-Provide a workouts.json file and ask Codex to import, validate and publish it. No manual terminal steps are required. Codex will:
+Increment the displayed minor version once per approved publication, including routine workout imports (for example, v0.4 to v0.5). Update the banner label and CSS/script URL version parameters in index.html and the version reference above in the same commit. Local previews and documentation-only changes do not increment the release.
+
+Provide a workouts.json file and ask Codex to import and validate it. No manual terminal steps are required. Codex will:
 
 1. Dry-run append for new dates, or explicitly requested replacement mode; review all prose, metadata, formatting and totals. Reject questionable data rather than silently rewriting swimming content.
 2. Apply the reviewed batch, run all tests and archive checks, report gaps/duplicates and whether today's workout exists, and check the static artifact/privacy.
-3. Commit the approved changes and push `main`; GitHub Actions automatically deploys after checks pass.
+3. Provide a local preview for review and accumulate further requested changes. When the user explicitly requests publication, finalize the release, run final checks, commit and push `main`; GitHub Actions automatically deploys after checks pass.
 4. Verify the live deployment and data, then report the website URL and any limitations.
 
 Use WORKOUT_EXPORT_PROMPT.md in the independent ChatGPT Swimming project. Workout generation remains entirely outside this repository. Archive updates are ordinary Git commits; revert a bad update and push the revert to roll back.

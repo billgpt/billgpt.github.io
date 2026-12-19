@@ -3,7 +3,7 @@
 - Masters Workouts is for informal backup swimming workouts within a Masters group. Use buildless HTML, CSS and JavaScript, with no backend, accounts, analytics, advertising, external fonts, paid services or AI APIs.
 - Workout generation remains independent in the user's ChatGPT Swimming project, including phone use. Never implement generation here or invent workouts.
 - Make routine implementation decisions independently. Ask about material changes to functionality, cost, privacy or maintainability.
-- The user approved initial GitHub Pages publication on December 18, 2026. For later requests to import, validate and publish supplied workouts, complete that workflow without asking again. Unrequested public changes still require authorization. Execute needed commands yourself.
+- The user approved initial GitHub Pages publication on December 18, 2026. As of December 19, 2026, default to implementing and verifying changes locally, including workout imports, and accumulate changes for the user's review. Publish only when the user explicitly asks to publish the reviewed changes. Execute needed commands yourself.
 - Keep changes focused, preserve user work, and explain necessary user involvement plainly.
 
 # Website behavior and presentation
@@ -28,15 +28,15 @@
 - Keep README.md current with structure, testing, data, import modes, limitations and deployment instructions.
 - Run `node --test tests/*.test.mjs`, `node scripts/workouts.mjs check`, and relevant syntax checks after data/logic changes.
 - Verify affected browser behavior and mobile wrapping locally; verify actual clipboard paste when copying changes if tools permit. Report any verification limitation honestly.
-- Leave a working local preview available for review. Do not claim deployment readiness without reporting missing workouts or other outstanding issues.
+- Leave a working local preview available for review. Local Git commits may accumulate between releases. Do not push to GitHub or deploy during local review. Do not claim deployment readiness without reporting missing workouts or other outstanding issues.
 
 # Publishing
 
-- Increment the visible website version by one minor release for each published site or workout-data update (v0.2 → v0.3 → v0.4, etc.). Update the label and CSS/script URL version parameters in index.html and the version reference in README.md in the same commit. Local previews and documentation-only edits do not consume a release number.
+- Increment the visible website version by one minor release for each approved publication, including workout-data updates (v0.4 → v0.5 → v0.6, etc.). A batch of locally reviewed changes consumes one release number. Update the label and CSS/script URL version parameters in index.html and the version reference in README.md in the same commit. Local previews and documentation-only edits do not consume a release number.
 - Deploy through GitHub Pages using the main-branch GitHub Actions workflow. Keep free GitHub hosting; no custom domain or paid services.
 - Build with `node scripts/build-site.mjs`; only the explicit public-file allowlist goes into dist/. Never host the repository root or private source inputs.
 - Maintain WORKOUT_EXPORT_PROMPT.md as the reusable export-format prompt for the independent Swimming project. Do not add generation logic.
-- For future supplied batches: dry-run, inspect content/arithmetic, reject or report conflicts, apply an authorized append/replacement, run tests and archive checks, review the Git diff/privacy, commit and push main, then verify deployment and live data.
+- For future supplied batches: dry-run, inspect content/arithmetic, reject or report conflicts, apply an authorized append/replacement, run tests and archive checks, review the Git diff/privacy, and leave a local preview. When the user explicitly requests publication of the reviewed changes, finalize the release, commit and push main, then verify deployment and live data.
 
 - Production repository: `billgpt/billgpt.github.io`; Pages URL: `https://billgpt.github.io/`. Push only reviewed changes on main. Never commit credentials or private machine paths.
 
