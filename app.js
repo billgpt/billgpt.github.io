@@ -53,7 +53,7 @@ async function show(updateUrl = true) {
     }
     $('status').textContent = '';
     $('distance').textContent = current.totalDistance;
-    $('metadata').textContent = 'Adjust intervals to suit your pace.';
+    $('metadata').textContent = 'Adjust intervals as needed.';
     const blocks = workoutBlocks(current.text).map(lines => {
       const block = document.createElement('div');
       block.className = 'workout-set';
