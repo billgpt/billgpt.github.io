@@ -10,7 +10,7 @@
 
 - Use America/New_York for today, including DST. On the public site, block future dates through every interface and dated URL; future JSON records may still be publicly hosted. Allow future dates in the loopback-hosted local preview for developer review.
 - Date-picker and previous/next changes load immediately and update the shareable URL. Keep copy, browser history, missing-workout and retry states. No Show workout, Back to today or separate permalink controls.
-- Preserve the preferred rounded panel, muted blue header, centered date with chevrons/calendar, prominent distance and adjacent Copy button. Display total distance once above the workout; end the panel after the workout text. Use sans-serif type, automatic light/dark mode, mobile-first responsive layout and accessible controls. No tagline, footer, decoration or animation.
+- Preserve the preferred rounded panel, muted blue header, centered date with chevrons/calendar, prominent distance and adjacent Copy button. Display total distance once above the workout; place a small, muted, right-aligned source-workout acknowledgment below the rounded panel. Use sans-serif type, automatic light/dark mode, mobile-first responsive layout and accessible controls. Preserve the approved production freestyle animation unless explicitly asked to change it. No tagline or additional footer.
 - Use four spaces per indentation level and blank lines between distinct training blocks. Keep related repetitions and instructions together. Wrap lines at their indentation; use compact line spacing and larger block gaps.
 - Bold existing functional labels introducing indented content. Do not impose mandatory headings or sections. Keep copied output as the original plain-text data, including blank lines and indentation.
 
@@ -32,7 +32,7 @@
 
 # Publishing
 
-- Increment the visible website version by one minor release for each approved publication, including workout-data updates (v0.4 → v0.5 → v0.6, etc.). A batch of locally reviewed changes consumes one release number. Update the label and CSS/script URL version parameters in index.html and the version reference in README.md in the same commit. Local previews and documentation-only edits do not consume a release number.
+- Increment the visible website version by one minor release for each approved publication, including workout-data updates (v1.0 → v1.1 → v1.2, etc.), unless the user requests a specific release number. A batch of locally reviewed changes consumes one release number. Update the label and CSS/script URL version parameters in index.html and the version reference in README.md in the same commit. Local previews and documentation-only edits do not consume a release number.
 - Deploy through GitHub Pages using the main-branch GitHub Actions workflow. Keep free GitHub hosting; no custom domain or paid services.
 - Build with `node scripts/build-site.mjs`; only the explicit public-file allowlist goes into dist/. Never host the repository root or private source inputs.
 - Maintain WORKOUT_EXPORT_PROMPT.md as the reusable export-format prompt for the independent Swimming project. Do not add generation logic.

@@ -25,6 +25,9 @@ test('release references advance together and mismatches fail', () => {
     const [next, readme] = releaseFiles(html, 'version (v0.9)');
     assert.equal((next.match(/0\.10/g) || []).length, 4);
     assert.equal(readme, 'version (v0.10)');
+    const [majorHtml, majorReadme] = releaseFiles(html.replaceAll('0.9', '1.0'), 'version (v1.0)');
+    assert.equal(majorHtml, html.replaceAll('0.9', '1.1'));
+    assert.equal(majorReadme, 'version (v1.1)');
     assert.throws(() => releaseFiles(html, 'version (v0.8)'), /disagree/);
 });
 function fixture(t, failing = false) {

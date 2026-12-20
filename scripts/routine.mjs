@@ -45,9 +45,10 @@ export function promptForDates(rows, template, through, from = rows.map(row => r
     return ranges.map(([start, end]) => body.replaceAll('[START DATE]', start).replaceAll('[END DATE]', end)).join('\n\n') + '\n';
 }
 export function releaseFiles(html, readme) {
-    const version = html.match(/class="version">v(0\.\d+)</)?.[1];
+    const version = html.match(/class="version">v(\d+\.\d+)</)?.[1];
     if (!version) throw new Error('Visible release version not found.');
-    const next = `0.${Number(version.split('.')[1]) + 1}`;
+    const [major, minor] = version.split('.');
+    const next = `${major}.${Number(minor) + 1}`;
     if (html.split(`?v=${version}"`).length !== 4 || readme.split(`(v${version})`).length !== 2) throw new Error('Release version references disagree.');
     return [html.replaceAll(`?v=${version}"`, `?v=${next}"`).replace(`>v${version}<`, `>v${next}<`), readme.replace(`(v${version})`, `(v${next})`)];
 }
