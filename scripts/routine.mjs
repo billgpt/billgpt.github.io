@@ -99,9 +99,9 @@ async function main() {
         else throw new Error('Invalid import option.');
     }
     const existing = validateWorkouts(json('data/workouts.json'));
-    const incoming = validateWorkouts(json(input));
-    if (!incoming.length) throw new Error('Empty batch.');
+    const incoming = json(input);
     const result = prepareBatch(existing, incoming, mode);
+    if (!incoming.length) throw new Error('Empty batch.');
     const start = result[0].date;
     const end = [easternToday(), result.at(-1).date, through].filter(Boolean).sort().at(-1);
     const gaps = missingDates(result, start, end);

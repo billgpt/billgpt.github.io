@@ -25,3 +25,15 @@ Formatting:
 
 Include every requested date exactly once. Confirm the stated yardage matches the written sets. Return valid JSON with no extra fields, comments or surrounding text in the downloadable file.
 ```
+
+## Optional LCM alternatives
+
+Use this separately for dates with existing SCY workouts. Supply the exact SCY originals from the Swimming project or the public BillGPT archive.
+
+```text
+Use the Swimming project's LCM adaptation rules to convert the existing BillGPT SCY workouts for [START DATE] through [END DATE], inclusive, to a 50-meter pool. Use the exact SCY originals for those dates. If any are missing, ask for them before proceeding.
+
+Preserve each day's training intent, set structure, strokes, equipment and cues. Adapt distances, repeats and send-offs for LCM. Check that every repeat fits a 50-meter pool and that the sets sum to the stated meter total.
+
+Return a downloadable UTF-8 JSON array of LCM records only, one per date. Use exactly four fields: "date" (YYYY-MM-DD), "pool" ("Long course meters"), "totalDistance" (a string like "3,600 meters"), and "text" (plain swimming instructions with intervals). Use \n for line breaks, \n\n between training blocks and four spaces per indentation level. Use functional labels only. Exclude titles, jokes, source references, metadata, commentary and disclaimers.
+```

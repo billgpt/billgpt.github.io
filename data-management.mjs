@@ -1,4 +1,4 @@
-import { validateWorkouts, validDate, shiftDate } from './dates.mjs';
+import { validateWorkouts, validDate, shiftDate, workoutKey, SCY } from './dates.mjs';
 
 // A conservative screen, not a substitute for reviewing prose before publication.
 export function contentIssues(rows) {
@@ -17,17 +17,20 @@ export function contentIssues(rows) {
 
 export function prepareBatch(existing, incoming, mode) {
   validateWorkouts(existing);
-  validateWorkouts(incoming);
+  validateWorkouts(incoming, { partial: true });
   const issues = contentIssues(incoming);
   if (issues.length) throw new Error(issues.join('\n'));
   if (!['append','replace-dates','replace-all'].includes(mode)) throw new Error('Unknown import mode.');
-  const byDate = new Map(existing.map(row => [row.date, row]));
-  if (mode === 'replace-all') return [...incoming].sort((a,b) => a.date.localeCompare(b.date));
-  for (const row of incoming) {
-    if (mode === 'append' && byDate.has(row.date)) throw new Error(`Duplicate date ${row.date}; append cannot overwrite workouts.`);
-    byDate.set(row.date, row);
+  const records = new Map();
+  if (mode !== 'replace-all') {
+    for (const row of existing) records.set(workoutKey(row), row);
   }
-  const result = [...byDate.values()].sort((a,b) => a.date.localeCompare(b.date));
+  for (const row of incoming) {
+    const key = workoutKey(row);
+    if (mode === 'append' && records.has(key)) throw new Error(`Duplicate workout on ${row.date} (${row.pool}); append cannot overwrite workouts.`);
+    records.set(key, row);
+  }
+  const result = [...records.values()].sort((a,b) => a.date.localeCompare(b.date) || (a.pool === SCY ? -1 : 1));
   validateWorkouts(result);
   const finalIssues = contentIssues(result);
   if (finalIssues.length) throw new Error(finalIssues.join('\n'));

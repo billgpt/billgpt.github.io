@@ -79,6 +79,15 @@ test('publication refuses unrelated files and unpublished commits', t => {
     f.git('add', '.'); f.git('commit', '-m', 'Unpublished work');
     assert.match(f.cli('import', f.input, '--publish').stderr, /differs from/);
 });
+test('routine accepts an LCM-only batch for an existing SCY date', t => {
+    const f = fixture(t);
+    const lcm = { ...f.original[0], pool: 'Long course meters', totalDistance: '300 meters', text: 'LCM fixture' };
+    writeFileSync(f.input, JSON.stringify([lcm]));
+    const result = f.cli('import', f.input);
+    assert.equal(result.status, 0, result.stderr);
+    assert.match(result.stdout, /Archive: 2; no gaps/);
+    assert.equal(f.git('status', '--porcelain'), '');
+});
 test('failed checks restore release files and index without changing HEAD', t => {
     const f = fixture(t, true);
     const before = f.git('rev-parse', 'HEAD');

@@ -16,19 +16,35 @@ export function shiftDate(value, days) {
 export function dateLabel(value) {
   return new Intl.DateTimeFormat('en-US', { timeZone:'UTC', weekday:'long', month:'long', day:'numeric', year:'numeric' }).format(new Date(`${value}T12:00:00Z`));
 }
-export function validateWorkouts(data) {
+export const SCY = 'Short course yards';
+export const LCM = 'Long course meters';
+const distances = new Map([
+  [SCY, /^[1-9]\d*(?:,\d{3})* yards$/],
+  [LCM, /^[1-9]\d*(?:,\d{3})* meters$/]
+]);
+export function workoutKey(item) {
+  return `${item.date}:${item.pool}`;
+}
+export function validateWorkouts(data, { partial = false } = {}) {
   if (!Array.isArray(data)) throw new Error('Workout data must be an array.');
-  const dates = new Set();
+  const keys = new Set();
   for (const [index, item] of data.entries()) {
     const fields = ['date','totalDistance','pool','text'];
     if (!item || typeof item !== 'object' || Array.isArray(item) ||
         Object.keys(item).length !== fields.length ||
         !fields.every(key => typeof item[key] === 'string' && item[key].trim()) ||
-        !validDate(item.date) || dates.has(item.date) ||
-        item.pool !== 'Short course yards' || !/^[1-9]\d*(?:,\d{3})* yards$/.test(item.totalDistance)) {
+        !validDate(item.date) || !distances.get(item.pool)?.test(item.totalDistance) ||
+        keys.has(workoutKey(item))) {
       throw new Error(`Invalid or duplicate workout at record ${index + 1}.`);
     }
-    dates.add(item.date);
+    keys.add(workoutKey(item));
+  }
+  if (!partial) {
+    for (const item of data) {
+      if (item.pool === LCM && !keys.has(workoutKey({ date: item.date, pool: SCY }))) {
+        throw new Error(`LCM requires an SCY workout on ${item.date}.`);
+      }
+    }
   }
   return data;
 }

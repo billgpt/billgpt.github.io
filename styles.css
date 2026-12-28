@@ -22,7 +22,12 @@ svg { width:18px; height:18px; fill:none; stroke:currentColor; stroke-width:1.6;
 #distance { font-size:1.8rem; line-height:1.25; font-weight:650; letter-spacing:-.025em; margin:0; }
 #copy { display:flex; align-items:center; gap:5px; flex-shrink:0; }
 #copy svg { width:15px; height:15px; }
-#metadata { color:var(--muted); font-size:.875rem; margin:0 0 12px; }
+.workout-options { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:6px; margin-bottom:12px; }
+.workout-options:has(#pool-switch:not([hidden])) { margin-top:6px; }
+#metadata { color:var(--muted); font-size:.875rem; margin:0; }
+#pool-switch { display:flex; padding:2px; border:1px solid var(--line); border-radius:10px; }
+#pool-switch button { border:0; border-radius:7px; padding:5px 8px; min-width:44px; min-height:36px; font-size:.8125rem; font-weight:600; }
+#pool-switch button[aria-pressed="true"] { background:var(--blue); color:#fff; }
 #metadata:empty,#distance:empty,.message:empty,#status:empty { display:none; }
 #workout { font-size:.9375rem; line-height:1.55; }
 .workout-set + .workout-set { margin-top:1.5rem; }

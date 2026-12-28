@@ -21,7 +21,7 @@ const rows = JSON.parse(readFileSync(new URL('../data/workouts.json',import.meta
 test('workout archive is valid and nonempty', () => {
   assert.equal(validateWorkouts(rows),rows);
   assert.ok(rows.length > 0);
-  assert.ok(rows.every(row => row.pool === 'Short course yards'));
+  assert.ok(rows.some(row => row.pool === 'Short course yards'));
 });
 test('validator rejects duplicate dates and missing fields', () => {
   assert.throws(()=>validateWorkouts([...rows,rows[0]]));

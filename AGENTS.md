@@ -16,10 +16,10 @@
 
 # Data and privacy
 
-- Use exactly four fields in each `data/workouts.json` record: date, totalDistance, pool and text. All workouts are short course yards (25-yard pool).
+- Use exactly four fields in each `data/workouts.json` record: date, totalDistance, pool and text. Each date has one SCY record (`Short course yards`, 25 yards) and optionally one LCM record (`Long course meters`, 50 meters). Match units to the pool. Show the SCY/LCM switch only for paired dates. Reset to SCY on date changes and copy the displayed variant.
 - Published text contains only swimming instructions, functional set labels, intervals, equipment requirements, training cues and yardage. Exclude workout titles, quips, jokes, invented names, source identifiers, provenance, generation rationale and internal validation commentary.
 - Generation should supply compliant formatting. Repository checks are a second check, not a generator or automatic content editor.
-- Use `node scripts/workouts.mjs` for checking, appending, replacing dates or replacing the entire archive. Dry-run before --write; routine publishing uses scripts/routine.mjs and its programmatic preflight. Reject duplicates, malformed records, bad indentation and suspected internal metadata. Report archive gaps.
+- Use `node scripts/workouts.mjs` for checking, appending, replacing dates or replacing the entire archive. Dry-run before --write; routine publishing uses scripts/routine.mjs and its programmatic preflight. Reject duplicate date/pool pairs, unpaired LCM, malformed records, bad indentation and suspected internal metadata. Report SCY gaps. Append LCM-only batches normally. Replacement matches date and pool and preserves the other variant.
 - Never silently remove, rewrite or correct swimming content during import. Reject or flag questionable prose for review; apply only explicitly authorized content changes. Heuristics cannot reliably identify every joke or invented label, so generation must check content before export; investigate flagged input rather than rewriting it. Routine data publishing follows the bounded checks below.
 - For website/deployment changes, audit changed files and newly introduced history/refs for private material; perform a comprehensive audit when provenance is uncertain. Routine data-only publication uses the already audited baseline and strict clean-checkout/remote checks below. Keep credentials, local environment files and dependencies out of Git. Preserve search-indexing discouragement; it is not access control.
 

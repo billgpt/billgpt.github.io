@@ -18,6 +18,22 @@ test('append rejects collisions; replace-dates preserves archive; replace-all re
 test('strict fields, types, pool and calendar validation', () => {
   for (const invalid of [ {...row('2026-12-01'),notes:'private'}, {...row('2026-12-01'),text:3}, {...row('2026-12-01'),pool:'meters'}, row('2026-02-30') ]) assert.throws(()=>validateWorkouts([invalid]));
 });
+test('optional LCM imports preserve SCY and replace only the matching pool', () => {
+  const scy = row('2026-12-20');
+  const lcm = { ...scy, pool: 'Long course meters', totalDistance: '1,000 meters', text: 'LCM fixture' };
+  const both = prepareBatch([scy], [lcm], 'append');
+  assert.deepEqual(both, [scy, lcm]);
+  assert.deepEqual(prepareBatch([], [lcm, scy], 'replace-all'), both);
+  assert.deepEqual(missingDates(both, scy.date, scy.date), []);
+  const replacement = { ...lcm, text: 'New fixture' };
+  assert.deepEqual(prepareBatch(both, [replacement], 'replace-dates'), [scy, replacement]);
+  assert.throws(() => prepareBatch(both, [lcm], 'append'), /Duplicate/);
+  assert.throws(() => prepareBatch([scy], [lcm, lcm], 'replace-dates'), /duplicate/);
+  assert.throws(() => prepareBatch([], [lcm], 'append'), /requires an SCY/);
+  assert.throws(() => prepareBatch(both, [lcm], 'replace-all'), /requires an SCY/);
+  assert.throws(() => validateWorkouts([scy, { ...lcm, totalDistance: scy.totalDistance }]));
+  assert.throws(() => validateWorkouts([{ ...scy, totalDistance: lcm.totalDistance }]));
+});
 test('internal metadata and bad indentation are rejected without rewriting', () => {
   for (const text of ['300 easy\nSources: example','300 easy\nValidation notes: passed','300 easy\n    https://example.com','300 easy\n  4x50']) {
     const input=row('2026-12-01',text);

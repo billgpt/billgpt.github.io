@@ -1,7 +1,7 @@
 import { readFile, writeFile, rename, unlink } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { resolve } from 'node:path';
-import { easternToday, validateWorkouts } from '../dates.mjs';
+import { easternToday, validateWorkouts, workoutKey, SCY } from '../dates.mjs';
 import { contentIssues, prepareBatch, missingDates } from '../data-management.mjs';
 
 const archive = fileURLToPath(new URL('../data/workouts.json', import.meta.url));
@@ -24,15 +24,16 @@ try {
   const result = incoming ? prepareBatch(existing,incoming,mode) : existing;
   const issues = contentIssues(result);
   if (issues.length) throw new Error(issues.join('\n'));
-  const sorted = result.map(row => row.date).sort();
+  const sorted = result.filter(row => row.pool === SCY).map(row => row.date).sort();
   const from = flags.get('--from') || sorted[0];
   const through = flags.get('--through') || [easternToday(),sorted.at(-1)].filter(Boolean).sort().at(-1);
   const missing = from ? missingDates(result,from,through) : [];
-  console.log(`${result.length} valid workouts. Range: ${sorted[0] || 'empty'} to ${sorted.at(-1) || 'empty'}.`);
+  console.log(`${result.length} valid workouts (${sorted.length} SCY, ${result.length - sorted.length} LCM). Range: ${sorted[0] || 'empty'} to ${sorted.at(-1) || 'empty'}.`);
   console.log(`Missing dates (${from || 'no start'} to ${through}): ${missing.join(', ') || 'none'}`);
   if (incoming) {
-    const oldDates = new Set(existing.map(row => row.date));
-    console.log(`Batch: ${incoming.length} workouts; ${incoming.filter(row=>!oldDates.has(row.date)).length} new, ${incoming.filter(row=>oldDates.has(row.date)).length} matching dates. Mode: ${mode}.`);
+    const oldKeys = new Set(existing.map(workoutKey));
+    const matches = incoming.filter(row => oldKeys.has(workoutKey(row))).length;
+    console.log(`Batch: ${incoming.length} workouts; ${incoming.length - matches} new, ${matches} matching date and pool. Mode: ${mode}.`);
     console.log('Content strings are preserved exactly; review the batch for titles, jokes and invented labels before applying.');
     if (flags.has('--write')) {
       const temporary = `${archive}.${process.pid}.tmp`;

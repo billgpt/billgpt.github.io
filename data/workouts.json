@@ -120,10 +120,22 @@
     "text": "16x50 1:05\n    1-4 choice, 5-8 free, 9-12 IM order, 13-16 free\n\n3 rounds (fly, back, breast by round)\n    75 (25 stroke/50 free) 1:25\n    75 (50 stroke/25 free) 1:25\n    75 stroke 1:35\n    75 (25 free/50 stroke) 1:30\n\n3x200 3:30\n    #1 free breathing 5/3/5/3 by 50\n    #2 IM\n    #3 free breathing 7/5 by 100\n\n5x125 free 2:00\n5x125 free 1:55\n\n150 ez"
   },
   {
+    "date": "2026-12-20",
+    "pool": "Long course meters",
+    "totalDistance": "3,400 meters",
+    "text": "16x50 1:10\n    1-4 choice, 5-8 free, 9-12 IM order, 13-16 free\n\n3 rounds (fly, back, breast by round)\n    50 (25 stroke/25 free) 1:00\n    100 (50 stroke/50 free) 2:05\n    50 stroke 1:10\n    100 (25 free/75 stroke) 2:15\n\n3x200 3:50\n    #1 free breathing 5/3/5/3 by 50\n    #2 IM\n    #3 free breathing 7/5 by 100\n\n5x100 free 1:45\n5x100 free 1:40\n\n100 ez"
+  },
+  {
     "date": "2026-12-21",
     "totalDistance": "3,500 yards",
     "pool": "Short course yards",
     "text": "8x50 drill/swim\n\n12x50 1:05\n    1-3 back, 4 fly, 5-7 breast, 8 fly, 9-11 free, 12 fly\n\n2 rounds\n    2x200 free 3:10\n    3x100 free 1:35\n    300 free 5:00\n    4x50 free :50\n\n100 kick"
+  },
+  {
+    "date": "2026-12-21",
+    "pool": "Long course meters",
+    "totalDistance": "3,300 meters",
+    "text": "8x50 drill/swim\n\n12x50 1:10\n    1-3 back, 4 fly, 5-7 breast, 8 fly, 9-11 free, 12 fly\n\n2 rounds\n    2x200 free 3:30\n    3x100 free 1:45\n    300 free 5:30\n    2x50 free :55\n\n100 kick"
   },
   {
     "date": "2026-12-22",
@@ -132,10 +144,22 @@
     "text": "300 swim\n\n2 rounds\n    2x125 free 2:00\n    4x50 stroke 1:05\n    100 kick 2:10\n\n3 rounds (tempo)\n    2x100 free 1:30\n    100 stroke 1:50\n    2x50 stroke 1:00\n    2x50 free :50 (last fast)\n\n3x200 pull 3:10\n\n100 cooldown"
   },
   {
+    "date": "2026-12-22",
+    "pool": "Long course meters",
+    "totalDistance": "3,300 meters",
+    "text": "300 swim\n\n2 rounds\n    2x100 free 1:45\n    4x50 stroke 1:10\n    100 kick 2:20\n\n3 rounds (tempo)\n    2x100 free 1:40\n    100 stroke 2:00\n    2x50 stroke 1:05\n    2x50 free :55 (last fast)\n\n2x200 pull 3:30\n\n100 cooldown"
+  },
+  {
     "date": "2026-12-23",
     "totalDistance": "3,600 yards",
     "pool": "Short course yards",
     "text": "2 rounds\n    200 swim\n    8x25 drill :40\n\n12x25 build :35\n12x50 free :55\n\n3 rounds\n    75 free 1:10\n    75 free 1:05\n    2x25 ez :45\n    75 free 1:00\n    25 ez :45\n\n6x150 free 2:25\n\n100 cooldown"
+  },
+  {
+    "date": "2026-12-23",
+    "pool": "Long course meters",
+    "totalDistance": "3,300 meters",
+    "text": "2 rounds\n    200 swim\n    4x50 drill 1:25\n\n6x50 build 1:10\n12x50 free 1:00\n\n3 rounds\n    100 free 1:45\n    50 free :50\n    50 ez 1:10\n    50 free :45\n    50 ez 1:10\n\n4x150 free 2:40\n\n100 cooldown"
   },
   {
     "date": "2026-12-24",
@@ -144,10 +168,22 @@
     "text": "300 free\n8x25 stroke :40\n100 IM\n\n8x50 count strokes :50\n\n3 rounds\n    150 free 2:15\n    150 free 2:10\n    150 middle 50 stroke 2:25\n\n3 rounds\n    50 sprint 1:15\n    2x25 ez :45\n\n3 rounds\n    125 overload IM 2:10\n    2x75 free descend 1:15\n    3x25 3 breaths :45\n\n100 ez"
   },
   {
+    "date": "2026-12-24",
+    "pool": "Long course meters",
+    "totalDistance": "3,500 meters",
+    "text": "300 free\n4x50 stroke 1:15\n100 IM\n\n8x50 count strokes :55\n\n3 rounds\n    100 free 1:40\n    150 free 2:25\n    150 middle 50 stroke 2:40\n\n3 rounds\n    50 sprint 1:20\n    50 ez 1:20\n\n3 rounds\n    150 overload IM 2:50 (75 fly, back, breast by round; 25 each other stroke in IM order)\n    2x50 free descend :55\n    50 (25 free 3 breaths/25 ez) 1:15\n\n100 ez"
+  },
+  {
     "date": "2026-12-25",
     "totalDistance": "4,000 yards",
     "pool": "Short course yards",
     "text": "200 swim\n4x75 drill/swim/drill\n3x100 (breast/free, back/breast, fly/back)\n\n2x200 IM 3:40\n4x50 IM order 1:05\n\n10x75 free\n    4x 1:15\n    3x 1:10\n    3x 1:05\n\n3 rounds\n    100 free 1:35\n    100 free 1:30\n    100 free 1:25\n    100 free 1:20\n\n650 cooldown"
+  },
+  {
+    "date": "2026-12-25",
+    "pool": "Long course meters",
+    "totalDistance": "3,700 meters",
+    "text": "200 swim\n2x100 drill/swim/drill (25/50/25)\n3x100 (breast/free, back/breast, fly/back)\n\n2x200 IM 4:00\n4x50 IM order 1:10\n\n7x100 free\n    3x 1:50\n    2x 1:45\n    2x 1:35\n\n3 rounds\n    100 free 1:45\n    100 free 1:40\n    100 free 1:35\n    100 free 1:30\n\n500 cooldown"
   },
   {
     "date": "2026-12-26",
@@ -156,10 +192,22 @@
     "text": "300 free\n200 stroke\n4x75 free drill/swim/drill\n4x50 stroke\n\n12x50 stroke drill/swim 1:10\n\n4 rounds\n    125 (75 stroke/50 free) 2:15\n    100 free 1:35\n    125 (100 free/25 stroke) 2:00\n\n500 pull\n\n100 cooldown"
   },
   {
+    "date": "2026-12-26",
+    "pool": "Long course meters",
+    "totalDistance": "3,300 meters",
+    "text": "300 free\n200 stroke\n3x100 free drill/swim/drill (25/50/25)\n4x50 stroke\n\n12x50 stroke drill/swim 1:15\n\n4 rounds\n    100 (75 stroke/25 free) 2:00\n    100 free 1:45\n    100 (75 free/25 stroke) 1:50\n\n400 pull\n\n100 cooldown"
+  },
+  {
     "date": "2026-12-27",
     "totalDistance": "3,550 yards",
     "pool": "Short course yards",
     "text": "6x50 free drill/swim\n4x50 back drill/swim\n8x25 kick :35\n\n6x75 free 1:20\n10x75 (50 back/25 fly) 1:35\n\n4x150 pull 2:25\n\n4 rounds\n    75 fast 1:25\n    2x25 ez :40\n    25 sprint :40\n    25 ez :45\n\n8x25 kick :35\n150 cooldown"
+  },
+  {
+    "date": "2026-12-27",
+    "pool": "Long course meters",
+    "totalDistance": "3,300 meters",
+    "text": "6x50 free drill/swim\n4x50 back drill/swim\n4x50 kick 1:15\n\n4x100 free 1:55\n6x100 (75 back/25 fly) 2:20\n\n4x150 pull 2:40\n\n4 rounds\n    50 fast 1:05\n    50 ez 1:15\n    50 (25 sprint/25 ez) 1:30\n\n4x50 kick 1:15\n200 cooldown"
   },
   {
     "date": "2026-12-28",
@@ -168,10 +216,22 @@
     "text": "2x100 free\n4x25 free drill\n4x50 breast\n4x25 free drill\n4x50 back\n\n4x25 fly\n12x50 free drill\n4x25 fly\n\n2 rounds\n    200 free 2:40\n    200 IM 3:10\n    100 free fast 1:30\n    200 free 2:40\n    4x25 ez :40\n\n12x25 focus underwater :45\n    4 fly, 4 back, 4 free\n\n100 ez"
   },
   {
+    "date": "2026-12-28",
+    "pool": "Long course meters",
+    "totalDistance": "3,300 meters",
+    "text": "2x100 free\n2x50 free drill\n2x50 breast\n2x50 free drill\n2x50 back\n\n2x50 fly\n12x50 free drill\n2x50 fly\n\n2 rounds\n    200 free 3:00\n    200 IM 3:30\n    100 free fast 1:40\n    150 free 2:15\n    50 ez 1:10\n\n6x50 focus underwater off walls 1:15\n    2 fly, 2 back, 2 free\n\n200 ez"
+  },
+  {
     "date": "2026-12-29",
     "totalDistance": "3,950 yards",
     "pool": "Short course yards",
     "text": "4x50 free drill/swim 1:00\n4x50 breast drill/swim 1:10\n6x75 free 1:25 (extension, Superman, build by 25)\n4x100 free 1:45\n\n4 rounds\n    2x100 free 1:20\n    150 free 2:30\n    2x100 free 1:20\n    4x25 :45\n\n100 cooldown"
+  },
+  {
+    "date": "2026-12-29",
+    "pool": "Long course meters",
+    "totalDistance": "3,700 meters",
+    "text": "4x50 free drill/swim 1:05\n4x50 breast drill/swim 1:15\n4x100 free 2:05 (25 extension/25 Superman/50 build)\n4x100 free 1:55\n\n4 rounds\n    2x100 free 1:30\n    100 free 1:50\n    2x100 free 1:30\n    2x50 1:10\n\n100 cooldown"
   },
   {
     "date": "2026-12-30",
@@ -180,9 +240,21 @@
     "text": "400 free\n6x50 alternate drill/swim and stroke\n\n50 free :40\n5x100 free 1:40\n50 free :40\n50 kick 1:15\n\n2x50 free :45\n4x100 free 1:35\n50 free :45\n50 kick 1:15\n\n2x50 free :50\n3x100 free 1:30\n2x50 free :50\n50 kick 1:15\n\n3x50 free :55\n2x100 free 1:25\n2x50 free :55\n50 kick 1:15\n\n3x50 free 1:00\n100 free 1:20\n3x50 free 1:00\n50 kick 1:15\n\n100 ez"
   },
   {
+    "date": "2026-12-30",
+    "pool": "Long course meters",
+    "totalDistance": "3,300 meters",
+    "text": "400 free\n4x50 alternate drill/swim and stroke\n\n50 free :45\n5x100 free 1:50\n50 kick 1:20\n\n2x50 free :50\n4x100 free 1:45\n50 free :50\n50 kick 1:20\n\n2x50 free :55\n3x100 free 1:40\n50 free :55\n50 kick 1:20\n\n3x50 free 1:00\n2x100 free 1:35\n2x50 free 1:00\n50 kick 1:20\n\n3x50 free 1:05\n100 free 1:30\n2x50 free 1:05\n50 kick 1:20\n\n100 ez"
+  },
+  {
     "date": "2026-12-31",
     "totalDistance": "3,600 yards",
     "pool": "Short course yards",
     "text": "300 swim\n2 rounds\n    100 reverse IM\n    150 drill/swim\n\n8x100\n    Odd 50 stroke/50 free 1:40\n    Even stroke 1:50\n\n4x150\n    #1 free breathe right 2:30\n    #2 stroke 2:45\n    #3 free breathe left 2:30\n    #4 stroke 2:45\n\n3x100 free 1:35\n300 pull 4:45\n2x300 free 4:45 descend\n\n200 cooldown"
+  },
+  {
+    "date": "2026-12-31",
+    "pool": "Long course meters",
+    "totalDistance": "3,300 meters",
+    "text": "200 swim\n2 rounds\n    100 reverse IM\n    100 drill/swim\n\n8x100\n    Odd 50 stroke/50 free 1:50\n    Even stroke 2:00\n\n4x150\n    #1 free breathe right 2:45\n    #2 stroke 3:00\n    #3 free breathe left 2:45\n    #4 stroke 3:00\n\n2x100 free 1:45\n300 pull 5:15\n2x300 free 5:15 descend\n\n200 cooldown"
   }
 ]
