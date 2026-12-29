@@ -170,9 +170,7 @@ const reduced = matchMedia('(prefers-reduced-motion: reduce)');
 let paused = reduced.matches;
 let elapsed = 0, lastTime, request, previousFrame;
 let distance = 0;
-function swim(time) {
-    if (lastTime !== undefined) elapsed += Math.min(time-lastTime,100);
-    lastTime = time;
+function render() {
     const frame = Math.floor(elapsed/300)%4;
     if (frame !== previousFrame) draw(frame);
     previousFrame = frame;
@@ -182,22 +180,33 @@ function swim(time) {
     const progress = lap%1;
     const x = distance * (right ? progress : 1-progress);
     canvas.style.transform = `translate(${x}px,-50%) scaleX(${right ? 1 : -1})`;
-    if (!paused) request = requestAnimationFrame(swim);
+}
+function swim(time) {
+    // The first frame can predate performance.now() at startup or resume.
+    if (lastTime !== undefined) elapsed += Math.max(0, Math.min(time-lastTime,100));
+    lastTime = time;
+    render();
+    request = requestAnimationFrame(swim);
+}
+function syncPlayback() {
+    cancelAnimationFrame(request);
+    lastTime = undefined;
+    if (!paused && !document.hidden) request = requestAnimationFrame(swim);
 }
 function play(value) {
     paused = !value;
-    cancelAnimationFrame(request);
-    lastTime = undefined;
     lane.setAttribute('aria-label',paused ? 'Play swimmer' : 'Pause swimmer');
-    swim(performance.now());
+    syncPlayback();
 }
 lane.hidden = false;
 function resizeLane() {
     distance = lane.clientWidth - canvas.clientWidth;
-    if (paused) swim(performance.now());
+    render();
 }
 new ResizeObserver(resizeLane).observe(lane);
 resizeLane();
 lane.addEventListener('click',() => play(paused));
 reduced.addEventListener('change',() => play(!reduced.matches));
+document.addEventListener('visibilitychange', syncPlayback);
+window.addEventListener('pageshow', syncPlayback);
 play(!paused);
