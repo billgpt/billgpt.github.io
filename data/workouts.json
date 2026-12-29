@@ -256,5 +256,377 @@
     "pool": "Long course meters",
     "totalDistance": "3,300 meters",
     "text": "200 swim\n2 rounds\n    100 reverse IM\n    100 drill/swim\n\n8x100\n    Odd 50 stroke/50 free 1:50\n    Even stroke 2:00\n\n4x150\n    #1 free breathe right 2:45\n    #2 stroke 3:00\n    #3 free breathe left 2:45\n    #4 stroke 3:00\n\n2x100 free 1:45\n300 pull 5:15\n2x300 free 5:15 descend\n\n200 cooldown"
+  },
+  {
+    "date": "2027-01-01",
+    "totalDistance": "3,900 yards",
+    "pool": "Short course yards",
+    "text": "800 swim (100 free/100 back)\n\n4x300 free 4:25, hold even pace\n100 easy\n\n3x250 free 3:40, descend 1-3\n50 easy\n\n5x100 free 1:25, hold strong aerobic pace\n100 easy\n\n2x150 pull 2:30, breathe 3/5/3 by 50\n100 easy"
+  },
+  {
+    "date": "2027-01-01",
+    "totalDistance": "3,600 meters",
+    "pool": "Long course meters",
+    "text": "800 swim (100 free/100 back)\n\n4x250 free 4:05, hold even pace\n100 easy\n\n3x200 free 3:20, descend 1-3\n100 easy\n\n5x100 free 1:35, hold strong aerobic pace\n100 easy\n\n2x150 pull 2:45, breathe 3/5/3 by 50\n100 easy"
+  },
+  {
+    "date": "2027-01-02",
+    "totalDistance": "3,600 yards",
+    "pool": "Short course yards",
+    "text": "4x150 2:25 (50 stroke/100 free)\n8x25 kick :35\n\n4x100 1:45 (75 stroke/25 free)\n8x25 drill :35 (alternate free and stroke)\n\n24x50 tempo\n    1-6 free :45\n    7-12 alternate back and breast :55\n    13-18 free :45\n    19-24 IM order by 50 :55\n\n12x75 free\n    1-4 1:15, descend\n    5-8 1:05, hold pace\n    9-12 1:10, descend\n100 easy"
+  },
+  {
+    "date": "2027-01-02",
+    "totalDistance": "3,300 meters",
+    "pool": "Long course meters",
+    "text": "4x150 2:40 (50 stroke/100 free)\n4x50 kick 1:10\n\n4x100 1:55 (75 stroke/25 free)\n4x50 drill 1:10 (alternate free and stroke)\n\n20x50 tempo\n    1-4 free :50\n    5-10 alternate back and breast 1:00\n    11-16 free :50\n    17-20 IM order by 50 1:00\n\n8x100 free\n    1-3 1:45, descend\n    4-6 1:35, hold pace\n    7-8 1:40, descend\n100 easy"
+  },
+  {
+    "date": "2027-01-03",
+    "totalDistance": "3,650 yards",
+    "pool": "Short course yards",
+    "text": "300 swim 50 stroke/50 free\n400 drill/swim by 50\n200 free, fingertip drag on recovery\n\n8x100 1:40\n    Odd 50 free/50 stroke\n    Even 75 free/25 stroke\n\n3 rounds\n    250 free strong 3:40\n    50 easy 1:10\n\n5 rounds\n    100 choice fast 1:40\n    50 easy 1:05\n\n300 easy"
+  },
+  {
+    "date": "2027-01-03",
+    "totalDistance": "3,300 meters",
+    "pool": "Long course meters",
+    "text": "300 swim 50 stroke/50 free\n300 drill/swim by 50\n200 free, fingertip drag on recovery\n\n8x100 1:50\n    Odd 50 free/50 stroke\n    Even 75 free/25 stroke\n\n3 rounds\n    200 free strong 3:20\n    50 easy 1:15\n50 easy 1:15\n\n4 rounds\n    100 choice fast 1:50\n    50 easy 1:10\n\n300 easy"
+  },
+  {
+    "date": "2027-01-04",
+    "totalDistance": "3,500 yards",
+    "pool": "Short course yards",
+    "text": "300 swim\n200 IM drill\n200 free\n100 kick\n\n12x50 1:00 (3 build, 1 kick, repeat)\n\n5 rounds\n    100 free tempo 1:30\n    50 stroke fast 1:00\n    50 free strong :50\n\n12x50 :55 (odd build, even hold pace)\n\n8x50 choice 1:00, long strokes\n100 easy"
+  },
+  {
+    "date": "2027-01-04",
+    "totalDistance": "3,200 meters",
+    "pool": "Long course meters",
+    "text": "300 swim\n200 IM drill\n200 free\n100 kick\n\n12x50 1:05 (3 build, 1 kick, repeat)\n\n4 rounds\n    100 free tempo 1:40\n    50 stroke fast 1:05\n    50 free strong :55\n\n10x50 1:00 (odd build, even hold pace)\n\n8x50 choice 1:05, long strokes\n100 easy"
+  },
+  {
+    "date": "2027-01-05",
+    "totalDistance": "3,950 yards",
+    "pool": "Short course yards",
+    "text": "300 free\n4x75 1:20 (50 IM order stroke/25 free)\n8x25 kick :35\n\n4x50 back 1:00, rotate through the hips\n4x50 free :55, distance per stroke\n\n6x75 kick 1:35, descend by 3\n\n400 free, build last 100\n300 pull 4:30\n3x200 free 2:50, hold pace\n4x100 free 1:25, descend\n4x50 free :45, strong\n\n4x75 1:30 (25 fly/50 free)\n100 easy"
+  },
+  {
+    "date": "2027-01-05",
+    "totalDistance": "3,600 meters",
+    "pool": "Long course meters",
+    "text": "300 free\n4x50 1:00 (25 IM order stroke/25 free)\n4x50 kick 1:10\n\n4x50 back 1:05, rotate through the hips\n4x50 free 1:00, distance per stroke\n\n4x100 kick 2:15, descend 1-4\n\n400 free, build last 100\n300 pull 5:00\n2x200 free 3:10, hold pace\n4x100 free 1:35, descend\n4x50 free :50, strong\n\n3x100 1:55 (25 fly/75 free)\n100 easy"
+  },
+  {
+    "date": "2027-01-06",
+    "totalDistance": "3,700 yards",
+    "pool": "Short course yards",
+    "text": "300 kick with fins\n4x100 kick 2:10 (alternate free and dolphin kick on back)\n4x50 kick 1:05\n\n8x50 1:05 (25 stroke drill/25 swim)\n6x100 1:50 (50 pull/50 kick)\n\n2 rounds\n    4x25 stroke IM order :35\n    2x50 1:05 (fly/back, breast/free)\n    100 IM 1:50\n    200 IM 3:30, build each 50\n\n12x50 1:10 (odd 25 free fast/25 easy kick, even 25 kick fast/25 easy free)\n\n200 easy kick"
+  },
+  {
+    "date": "2027-01-06",
+    "totalDistance": "3,400 meters",
+    "pool": "Long course meters",
+    "text": "200 kick with fins\n4x100 kick 2:20 (alternate free and dolphin kick on back)\n4x50 kick 1:10\n\n6x50 1:10 (25 stroke drill/25 swim)\n5x100 2:00 (50 pull/50 kick)\n\n2 rounds\n    2x50 1:10 (25 of each stroke in IM order)\n    2x50 1:10 (fly/back, breast/free)\n    100 IM 2:00\n    200 IM 3:50, build each 50\n\n12x50 1:15 (odd 25 free fast/25 easy kick, even 25 kick fast/25 easy free)\n\n200 easy kick"
+  },
+  {
+    "date": "2027-01-07",
+    "totalDistance": "3,900 yards",
+    "pool": "Short course yards",
+    "text": "200 swim\n3x100 free 1:35\n3x100 stroke drill/swim 1:55\n\n6x150 2:35 (50 fly/50 back/50 free, 50 back/50 breast/50 free, alternate)\n\n3 rounds\n    2x50 choice sprint 1:20\n    100 easy 2:00\n\n300 free, steady\n200 IM\n300 free, build by 100\n\n4x150 free 2:15, negative split\n200 easy"
+  },
+  {
+    "date": "2027-01-07",
+    "totalDistance": "3,600 meters",
+    "pool": "Long course meters",
+    "text": "200 swim\n3x100 free 1:45\n3x100 stroke drill/swim 2:05\n\n6x150 2:50 (50 fly/50 back/50 free, 50 back/50 breast/50 free, alternate)\n\n3 rounds\n    2x50 choice sprint 1:25\n    100 easy 2:10\n\n200 free, steady\n200 IM\n200 free, build by 100\n\n4x150 free 2:30, negative split\n100 easy"
+  },
+  {
+    "date": "2027-01-08",
+    "totalDistance": "3,600 yards",
+    "pool": "Short course yards",
+    "text": "300 free\n4x50 free drill/swim :55\n4x50 stroke 1:05 (alternate back and breast)\n\n12x75 1:20 (25 fly/50 free drill-swim)\n\n2 rounds\n    300 free 4:15, steady strong\n    200 IM 3:15\n    2x100 free 1:30, build then fast\n    2x50 easy 1:10\n\n8x25 choice :40, clean breakout and accelerate\n200 easy"
+  },
+  {
+    "date": "2027-01-08",
+    "totalDistance": "3,300 meters",
+    "pool": "Long course meters",
+    "text": "300 free\n4x50 free drill/swim 1:00\n4x50 stroke 1:10 (alternate back and breast)\n\n8x100 1:55 (25 fly/75 free drill-swim)\n\n2 rounds\n    250 free 4:00, steady strong\n    200 IM 3:35\n    2x100 free 1:40, build then fast\n    50 easy 1:15\n\n4x50 choice :55, clean breakout and accelerate first 25, easy to wall\n200 easy"
+  },
+  {
+    "date": "2027-01-09",
+    "totalDistance": "3,700 yards",
+    "pool": "Short course yards",
+    "text": "3 rounds\n    100 free drill/swim 1:45\n    50 stroke 1:00\n    50 free build :55\n\n16x25 kick :35 (4 easy/4 strong, repeat)\n\n6x50 free 1:05, alternate strong and sprint\n3x100 IM 1:55, descend\n4x50 free :55, smooth\n200 IM, steady\n\n12x25 :40 (odd fast choice, even easy)\n\n12x100 free\n    1-3 1:40\n    4-6 1:35\n    7-9 1:30\n    10-12 1:25\n    Hold pace as intervals tighten\n\n200 easy"
+  },
+  {
+    "date": "2027-01-09",
+    "totalDistance": "3,400 meters",
+    "pool": "Long course meters",
+    "text": "3 rounds\n    100 free drill/swim 1:55\n    50 stroke 1:05\n    50 free build 1:00\n\n8x50 kick 1:10 (2 easy/2 strong, repeat)\n\n6x50 free 1:10, alternate strong and sprint\n2x100 IM 2:05, descend\n4x50 free 1:00, smooth\n200 IM, steady\n\n6x50 1:10 (25 fast choice/25 easy)\n\n10x100 free\n    1-2 1:50\n    3-5 1:45\n    6-8 1:40\n    9-10 1:35\n    Hold pace as intervals tighten\n\n200 easy"
+  },
+  {
+    "date": "2027-01-10",
+    "totalDistance": "3,800 yards",
+    "pool": "Short course yards",
+    "text": "300 free\n8x50 1:00 (2 fly/back, 2 back, 2 breast, 2 free)\n\n16x25 kick :40 (odd fast, even easy)\n\n8x75 free 1:10, build each\n8x75 free 1:05, hold strong pace\n\n4 rounds\n    75 free sprint 1:30\n    75 easy 1:40\n\n8x50 IM order 1:00\n\n4 rounds\n    50 choice sprint 1:15\n    50 easy 1:15\n\n100 cool down"
+  },
+  {
+    "date": "2027-01-10",
+    "totalDistance": "3,500 meters",
+    "pool": "Long course meters",
+    "text": "300 free\n8x50 1:05 (2 fly/back, 2 back, 2 breast, 2 free)\n\n8x50 kick 1:20 (25 fast/25 easy)\n\n5x100 free 1:45, build each\n5x100 free 1:40, hold strong pace\n\n4 rounds\n    100 free 2:00 (75 sprint/25 easy)\n    50 easy 1:15\n\n8x50 IM order 1:05\n\n3 rounds\n    50 choice sprint 1:20\n    50 easy 1:20\n\n100 cool down"
+  },
+  {
+    "date": "2027-01-11",
+    "totalDistance": "3,550 yards",
+    "pool": "Short course yards",
+    "text": "3 rounds\n    150 free 2:20 (50 drill/100 swim)\n    50 back/breast 1:05\n    50 fly/back 1:05\n\n10x50 free :55 (2 drill/swim, 2 build, 1 fast, repeat)\n6x50 breast drill/swim 1:10\n\n4x100 free 1:30, steady pace\n2x50 easy 1:10\n2x100 free fast 1:45\n100 easy\n\n3x100 free 1:25, steady pace\n50 easy\n2x100 free fast 1:40\n50 easy\n\n3x100 free 1:20, strong pace\n100 easy\n100 free fast, 30s rest\n100 easy"
+  },
+  {
+    "date": "2027-01-11",
+    "totalDistance": "3,200 meters",
+    "pool": "Long course meters",
+    "text": "3 rounds\n    100 free 1:50 (50 drill/50 swim)\n    50 back/breast 1:10\n    50 fly/back 1:10\n\n10x50 free 1:00 (2 drill/swim, 2 build, 1 fast, repeat)\n6x50 breast drill/swim 1:15\n\n3x100 free 1:40, steady pace\n2x50 easy 1:15\n2x100 free fast 1:55\n100 easy\n\n3x100 free 1:35, steady pace\n50 easy\n2x100 free fast 1:50\n50 easy\n\n2x100 free 1:30, strong pace\n100 easy\n100 free fast, 30s rest\n100 easy"
+  },
+  {
+    "date": "2027-01-12",
+    "totalDistance": "3,850 yards",
+    "pool": "Short course yards",
+    "text": "300 free\n200 stroke/free by 50\n200 IM drill/swim\n\n6x125 2:10 (75 stroke/50 free; rotate fly, back, breast, choice)\n\n400 pull, long strokes\n100 easy\n\n16x75 free\n    1-4 1:15, build\n    5-8 1:05, steady\n    9-12 1:10, descend\n    13-16 1:05, hold pace\n\n400 free, negative split\n\n8x25 choice :40, focus on streamline and breakout\n100 easy"
+  },
+  {
+    "date": "2027-01-12",
+    "totalDistance": "3,500 meters",
+    "pool": "Long course meters",
+    "text": "300 free\n200 stroke/free by 50\n200 IM drill/swim\n\n6x100 1:55 (alternate 50 stroke/50 free and 75 stroke/25 free; rotate fly, back, breast, choice)\n\n400 pull, long strokes\n100 easy\n\n10x100 free\n    1-3 1:50, build\n    4-5 1:40, steady\n    6-8 1:45, descend\n    9-10 1:40, hold pace\n\n400 free, negative split\n\n4x50 choice 1:00, focus on streamline and breakout, easy after 25\n100 easy"
+  },
+  {
+    "date": "2027-01-13",
+    "totalDistance": "3,800 yards",
+    "pool": "Short course yards",
+    "text": "300 swim\n200 kick\n200 IM drill/swim\n\n12x50 1:00 drill/swim (alternate free and stroke)\n\n8x75 pull 1:15, breathe 3/5/3 by 25\n\n5x100 free 1:35, descend\n100 easy\n4x75 1:35 (50 fly or back/25 free), strong\n100 easy\n6x50 free :55, build\n100 easy\n8x25 choice :40 (odd fast, even easy)\n\n200 kick\n100 easy"
+  },
+  {
+    "date": "2027-01-13",
+    "totalDistance": "3,500 meters",
+    "pool": "Long course meters",
+    "text": "300 swim\n200 kick\n200 IM drill/swim\n\n12x50 1:05 drill/swim (alternate free and stroke)\n\n6x100 pull 1:50, breathe 3/5/3/3 by 25\n\n4x100 free 1:45, descend\n100 easy\n2x100 2:00 (50 fly or back/50 free), strong\n100 easy\n4x50 free 1:00, build\n100 easy\n4x50 choice 1:10 (25 fast/25 easy)\n\n200 kick\n100 easy"
+  },
+  {
+    "date": "2027-01-14",
+    "totalDistance": "3,950 yards",
+    "pool": "Short course yards",
+    "text": "400 free\n200 IM drill/swim\n200 kick\n\n6x75 1:25 (25 drill/50 swim, alternate free and stroke)\n6x25 kick :35\n\n6x125 IM 2:20, double fly, back, breast, free, then back and breast on the last two\n\n4 rounds\n    150 free fast 2:25\n    100 easy 2:00\n\n3 rounds\n    100 free fast 1:35\n    50 free easy 1:10\n    25 free sprint :40\n    25 easy :45\n\n200 easy kick"
+  },
+  {
+    "date": "2027-01-14",
+    "totalDistance": "3,700 meters",
+    "pool": "Long course meters",
+    "text": "400 free\n200 IM drill/swim\n200 kick\n\n4x100 1:55 (50 drill/50 swim, alternate free and stroke)\n2x50 kick 1:10\n\n4x150 IM 2:50 (50 extra stroke, rotate in IM order, then 100 IM)\n\n4 rounds\n    150 free fast 2:40\n    100 easy 2:10\n\n3 rounds\n    100 free fast 1:45\n    50 free easy 1:15\n    50 free 1:25 (25 sprint/25 easy)\n\n200 easy kick"
+  },
+  {
+    "date": "2027-01-15",
+    "totalDistance": "3,700 yards",
+    "pool": "Short course yards",
+    "text": "6x50 stroke drill 1:05\n150 stroke swim\n\n6x50 free drill :55\n3x50 stroke 1:00\n\n4x50 choice drill 1:05\n4x25 stroke :35, build\n\n4x150 swim 2:20, descend 1-4\n\n2 rounds\n    2x400 free 5:55, hold pace\n    100 free easy 1:50\n\n100 easy"
+  },
+  {
+    "date": "2027-01-15",
+    "totalDistance": "3,400 meters",
+    "pool": "Long course meters",
+    "text": "4x50 stroke drill 1:10\n200 stroke swim\n\n4x50 free drill 1:00\n4x50 stroke 1:05\n\n4x50 choice drill 1:10\n2x50 stroke 1:10, build\n\n4x150 swim 2:35, descend 1-4\n\n2 rounds\n    2x350 free 5:45, hold pace\n    100 free easy 2:00\n\n100 easy"
+  },
+  {
+    "date": "2027-01-16",
+    "totalDistance": "3,950 yards",
+    "pool": "Short course yards",
+    "text": "8x50 drill/swim 1:00\n8x25 kick :35\n\n8x75 1:20 (odd 50 stroke/25 free, even 50 free/25 stroke)\n\n8x25 free :40, alternate sprint and easy\n100 easy\n8x25 stroke :45, alternate sprint and easy\n100 easy\n\n3 rounds\n    200 pull 3:00\n    100 stroke 1:50\n    100 free 1:35, build\n    2x100 free 1:25, strong\n    50 easy 1:10\n\n200 cool down"
+  },
+  {
+    "date": "2027-01-16",
+    "totalDistance": "3,700 meters",
+    "pool": "Long course meters",
+    "text": "6x50 drill/swim 1:05\n4x50 kick 1:10\n\n6x100 1:50 (odd 50 stroke/50 free, even 50 free/50 stroke)\n\n4x50 free 1:10 (25 sprint/25 easy)\n100 easy\n4x50 stroke 1:20 (25 sprint/25 easy)\n100 easy\n\n3 rounds\n    150 pull 2:30\n    100 stroke 2:00\n    100 free 1:45, build\n    2x100 free 1:35, strong\n    50 easy 1:15\n\n200 cool down"
+  },
+  {
+    "date": "2027-01-17",
+    "totalDistance": "4,000 yards",
+    "pool": "Short course yards",
+    "text": "300 free\n4x150 2:35 (50 back/50 breast/50 free)\n200 IM drill\n\n4x100 kick 2:05\n\n18x50 free\n    1-6 :55, count strokes\n    7-12 :50, build speed\n    13-18 :45, hold strong pace\n\n6x200 free 2:55, negative split each\n100 easy\n\n8x25 :40 (4 free, 4 fly; odd sprint, even easy)\n100 cool down"
+  },
+  {
+    "date": "2027-01-17",
+    "totalDistance": "3,600 meters",
+    "pool": "Long course meters",
+    "text": "200 free\n4x150 2:50 (50 back/50 breast/50 free)\n200 IM drill\n\n4x100 kick 2:15\n\n16x50 free\n    1-6 1:00, count strokes\n    7-11 :55, build speed\n    12-16 :50, hold strong pace\n\n5x200 free 3:15, negative split each\n100 easy\n\n4x50 1:10 (2 free, 2 fly; 25 sprint/25 easy)\n100 cool down"
+  },
+  {
+    "date": "2027-01-18",
+    "totalDistance": "3,700 yards",
+    "pool": "Short course yards",
+    "text": "300 free\n4x75 free 1:20 (drill/swim/drill)\n200 IM\n4x75 stroke 1:30 (drill/swim/drill)\n\n500 free, steady with last 100 build\n\n2 rounds\n    200 free 3:00, smooth\n    400 free 5:40, hold pace\n    300 free 4:20, negative split\n\n4x50 easy 1:05\n100 kick"
+  },
+  {
+    "date": "2027-01-18",
+    "totalDistance": "3,300 meters",
+    "pool": "Long course meters",
+    "text": "200 free\n3x100 free 1:50 (25 drill/50 swim/25 drill)\n200 IM\n3x100 stroke 2:00 (25 drill/50 swim/25 drill)\n\n400 free, steady with last 100 build\n\n2 rounds\n    200 free 3:20, smooth\n    350 free 5:25, hold pace\n    250 free 4:10, negative split\n\n4x50 easy 1:10\n100 kick"
+  },
+  {
+    "date": "2027-01-19",
+    "totalDistance": "3,800 yards",
+    "pool": "Short course yards",
+    "text": "8x75 1:25 (25 drill/50 swim; odd free, even stroke)\n\n12x25 kick :35, descend by 4\n\n2 rounds\n    100 stroke/free 1:45\n    6x50 free :55, alternate build and fast\n    100 easy 1:55\n\n400 free strong 6:00\n300 free negative split 4:30\n4x100 pull 1:30, descend\n400 free, build by 100 to fast\n\n6x50 kick 1:10, alternate strong and easy\n100 easy"
+  },
+  {
+    "date": "2027-01-19",
+    "totalDistance": "3,400 meters",
+    "pool": "Long course meters",
+    "text": "6x100 1:55 (50 drill/50 swim; odd free, even stroke)\n\n6x50 kick 1:10, descend by 3\n\n2 rounds\n    100 stroke/free 1:55\n    4x50 free 1:00, alternate build and fast\n    100 easy 2:05\n\n400 free strong 6:40\n300 free negative split 5:00\n3x100 pull 1:40, descend\n300 free, build by 100 to fast\n\n6x50 kick 1:15, alternate strong and easy\n100 easy"
+  },
+  {
+    "date": "2027-01-20",
+    "totalDistance": "3,900 yards",
+    "pool": "Short course yards",
+    "text": "300 swim\n2x150 2:35 (50 back/50 breast/50 free)\n2x100 drill/swim 1:50\n\n8x100\n    Odd 50 stroke/50 free 1:40\n    Even stroke 1:50\n\n4x150 2:25 (50 free/50 stroke/50 free, breathe to opposite sides on the free)\n\n400 swim, steady\n400 pull, negative split\n4x100 free 1:25, descend\n400 free strong\n100 easy"
+  },
+  {
+    "date": "2027-01-20",
+    "totalDistance": "3,500 meters",
+    "pool": "Long course meters",
+    "text": "200 swim\n2x150 2:50 (50 back/50 breast/50 free)\n2x100 drill/swim 2:00\n\n8x100\n    Odd 50 stroke/50 free 1:50\n    Even stroke 2:00\n\n4x150 2:40 (50 free/50 stroke/50 free, breathe to opposite sides on the free)\n\n350 swim, steady\n350 pull, negative split\n3x100 free 1:35, descend\n300 free strong\n100 easy"
+  },
+  {
+    "date": "2027-01-21",
+    "totalDistance": "3,700 yards",
+    "pool": "Short course yards",
+    "text": "12x50 drill/swim 1:00 (alternate free and stroke)\n\n8x75 free 1:20 (25 smooth/25 strong/25 build)\n8x25 free drill :35\n\n6x150 2:30\n    1-2 100 free/50 stroke\n    3-4 50 stroke/100 free\n    5-6 50 free/50 stroke/50 free\n\n12x25 kick :35\n\n6 rounds\n    75 free strong 1:20\n    50 free sprint 1:05\n    25 easy :40\n\n200 easy"
+  },
+  {
+    "date": "2027-01-21",
+    "totalDistance": "3,400 meters",
+    "pool": "Long course meters",
+    "text": "10x50 drill/swim 1:05 (alternate free and stroke)\n\n6x100 free 1:55 (50 smooth/25 strong/25 build)\n4x50 free drill 1:10\n\n6x150 2:45\n    1-2 100 free/50 stroke\n    3-4 50 stroke/100 free\n    5-6 50 free/50 stroke/50 free\n\n6x50 kick 1:10\n\n4 rounds\n    100 free strong 1:50\n    50 free sprint 1:10\n    50 easy 1:10\n\n100 easy"
+  },
+  {
+    "date": "2027-01-22",
+    "totalDistance": "3,900 yards",
+    "pool": "Short course yards",
+    "text": "300 free\n200 reverse IM\n2x100 stroke 1:55\n100 free\n\n8x75 stroke 1:30 (2 of each in IM order)\n\n20x100 free\n    1-5 1:35, smooth\n    6-8 1:20, hold pace\n    9-12 1:30, descend\n    13-16 1:25, strong\n    17-20 1:40, descend to fast\n\n8x50 stroke 1:05 (2 of each in reverse IM order)\n\n100 easy"
+  },
+  {
+    "date": "2027-01-22",
+    "totalDistance": "3,600 meters",
+    "pool": "Long course meters",
+    "text": "300 free\n200 reverse IM\n2x100 stroke 2:05\n100 free\n\n8x50 stroke 1:10 (2 of each in IM order)\n\n18x100 free\n    1-4 1:45, smooth\n    5-7 1:30, hold pace\n    8-11 1:40, descend\n    12-14 1:35, strong\n    15-18 1:50, descend to fast\n\n8x50 stroke 1:10 (2 of each in reverse IM order)\n\n200 easy"
+  },
+  {
+    "date": "2027-01-23",
+    "totalDistance": "3,800 yards",
+    "pool": "Short course yards",
+    "text": "2x150 2:25, smooth free\n2x100 IM drill 1:55\n4x75 stroke 1:25, focus on recovery\n2x50 stroke 1:00\n\n6x50 free drill/swim :55\n6x50 stroke drill/swim 1:05\n\n3 rounds\n    2x75 stroke 1:30\n    2x100 free 1:30\n    150 free 2:15, negative split\n    100 free 1:35\n    2x50 stroke 1:05\n\n200 cool down"
+  },
+  {
+    "date": "2027-01-23",
+    "totalDistance": "3,400 meters",
+    "pool": "Long course meters",
+    "text": "2x150 2:40, smooth free\n2x100 IM drill 2:05\n4x50 stroke 1:10, focus on recovery\n2x50 stroke 1:05\n\n6x50 free drill/swim 1:00\n6x50 stroke drill/swim 1:10\n\n3 rounds\n    2x50 stroke 1:10\n    2x100 free 1:40\n    100 free 1:40, negative split\n    100 free 1:45\n    2x50 stroke 1:10\n\n200 cool down"
+  },
+  {
+    "date": "2027-01-24",
+    "totalDistance": "3,900 yards",
+    "pool": "Short course yards",
+    "text": "200 free\n200 stroke/free by 50\n100 free\n4x50 stroke 1:00\n\n8x75 free 1:15 (50 distance per stroke/25 build)\n8x125 2:15 (50 back/25 fly/50 free)\n\n12x100 free\n    1-3 1:45, smooth turns\n    4-6 1:35, descend\n    7-9 1:25, hold pace\n    10-12 1:30, descend to fast\n\n6x50 kick 1:10 (25 dolphin/25 flutter)\n100 easy"
+  },
+  {
+    "date": "2027-01-24",
+    "totalDistance": "3,500 meters",
+    "pool": "Long course meters",
+    "text": "200 free\n200 stroke/free by 50\n100 free\n4x50 stroke 1:05\n\n8x50 free :55 (25 distance per stroke/25 build)\n8x100 1:55 (25 back/25 fly/50 free)\n\n12x100 free\n    1-3 1:55, smooth turns\n    4-6 1:45, descend\n    7-9 1:35, hold pace\n    10-12 1:40, descend to fast\n\n6x50 kick 1:15 (25 dolphin/25 flutter)\n100 easy"
+  },
+  {
+    "date": "2027-01-25",
+    "totalDistance": "4,000 yards",
+    "pool": "Short course yards",
+    "text": "200 free\n4x200 pull 3:00 (breathe 3/5/3/5 by 50)\n\n8x50 kick 1:10\n\n8x100 1:50 (2 fly/back, 2 back/breast, 2 breast/free, 2 IM)\n\n8x50 free :45, hold pace\n6x50 stroke 1:05, build\n6x50 free :40, strong\n4x50 stroke 1:10, descend\n4x50 free :45, fast\n\n6x50 1:00 (25 stroke/25 free, rotate fly, back, breast)\n100 easy"
+  },
+  {
+    "date": "2027-01-25",
+    "totalDistance": "3,700 meters",
+    "pool": "Long course meters",
+    "text": "200 free\n3x200 pull 3:20 (breathe 3/5/3/5 by 50)\n\n8x50 kick 1:15\n\n8x100 2:00 (2 fly/back, 2 back/breast, 2 breast/free, 2 IM)\n\n6x50 free :50, hold pace\n6x50 stroke 1:10, build\n6x50 free :45, strong\n4x50 stroke 1:15, descend\n4x50 free :50, fast\n\n6x50 1:05 (25 stroke/25 free, rotate fly, back, breast)\n100 easy"
+  },
+  {
+    "date": "2027-01-26",
+    "totalDistance": "4,000 yards",
+    "pool": "Short course yards",
+    "text": "300 swim\n4x75 drill/swim/drill 1:25\n4x100 1:50 (50 stroke/50 free)\n\n2x200 IM 3:20\n4x50 IM order 1:05\n\n12x75 free\n    1-6 1:15, hold pace\n    7-12 1:05, descend by 3\n\n10x100 free\n    1-3 1:30\n    4-5 1:20\n    6-8 1:35\n    9-10 1:20\n\n500 easy, alternate swim and pull by 100"
+  },
+  {
+    "date": "2027-01-26",
+    "totalDistance": "3,700 meters",
+    "pool": "Long course meters",
+    "text": "300 swim\n3x100 drill/swim/drill 1:55 (25 drill/50 swim/25 drill)\n4x100 2:00 (50 stroke/50 free)\n\n2x200 IM 3:40\n4x50 IM order 1:10\n\n8x100 free\n    1-4 1:45, hold pace\n    5-8 1:35, descend by 2\n\n9x100 free\n    1-3 1:40\n    4-5 1:30\n    6-7 1:45\n    8-9 1:30\n\n400 easy, alternate swim and pull by 100"
+  },
+  {
+    "date": "2027-01-27",
+    "totalDistance": "3,500 yards",
+    "pool": "Short course yards",
+    "text": "8x50 drill/swim 1:00\n4x75 stroke 1:30, drill/swim/drill\n\n4 rounds\n    100 stroke/free 1:45\n    50 free :50\n    50 choice (25 fast/25 smooth) 1:05\n\n500 pull, build last 100\n\n20x50\n    1-6 free :50, descend by 3\n    7-10 stroke 1:00, strong\n    11-16 free :45, hold pace\n    17-20 stroke 1:00, descend\n\n12x25 kick :35\n200 easy"
+  },
+  {
+    "date": "2027-01-27",
+    "totalDistance": "3,200 meters",
+    "pool": "Long course meters",
+    "text": "8x50 drill/swim 1:05\n3x100 stroke 2:00, 25 drill/50 swim/25 drill\n\n4 rounds\n    50 stroke/free 1:00\n    50 free :55\n    50 choice (25 fast/25 smooth) 1:10\n\n500 pull, build last 100\n\n18x50\n    1-6 free :55, descend by 3\n    7-10 stroke 1:05, strong\n    11-14 free :50, hold pace\n    15-18 stroke 1:05, descend\n\n6x50 kick 1:10\n200 easy"
+  },
+  {
+    "date": "2027-01-28",
+    "totalDistance": "3,800 yards",
+    "pool": "Short course yards",
+    "text": "400 swim\n4x100 drill/swim 1:50 (alternate free and stroke)\n\n500 free (100 build/300 steady breathing by 5/100 strong)\n\n2x300 IM 5:10, negative split (75 of each stroke)\n\n4x150 free 2:20 (50 fast/100 tempo)\n\n2x300 free 4:25 (200 strong/100 fast)\n\n8x50 1:10 (25 sprint/25 easy kick)\n4x50 kick 1:10, build\n100 easy"
+  },
+  {
+    "date": "2027-01-28",
+    "totalDistance": "3,600 meters",
+    "pool": "Long course meters",
+    "text": "300 swim\n4x100 drill/swim 2:00 (alternate free and stroke)\n\n500 free (100 build/300 steady breathing by 5/100 strong)\n\n2x300 IM 5:40, negative split (75 of each stroke)\n\n4x150 free 2:35 (50 fast/100 tempo)\n\n2x250 free 4:05 (150 strong/100 fast)\n\n8x50 1:15 (25 sprint/25 easy kick)\n4x50 kick 1:15, build\n100 easy"
+  },
+  {
+    "date": "2027-01-29",
+    "totalDistance": "3,700 yards",
+    "pool": "Short course yards",
+    "text": "300 free\n200 stroke/free by 50\n6x50 kick 1:10\n\n8x125 2:10 (odd 75 stroke/50 free, even 50 stroke/75 free)\n\n4 rounds\n    2x50 free (25 fast/25 smooth) :55, increase speed by round\n    50 easy 1:10\n\n5x200 free 2:45, hold pace\n200 free easy\n100 cool down"
+  },
+  {
+    "date": "2027-01-29",
+    "totalDistance": "3,400 meters",
+    "pool": "Long course meters",
+    "text": "200 free\n200 stroke/free by 50\n6x50 kick 1:15\n\n8x100 1:55 (odd 75 stroke/25 free, even 25 stroke/75 free)\n\n4 rounds\n    2x50 free (25 fast/25 smooth) 1:00, increase speed by round\n    50 easy 1:15\n\n5x200 free 3:05, hold pace\n200 free easy\n100 cool down"
+  },
+  {
+    "date": "2027-01-30",
+    "totalDistance": "3,950 yards",
+    "pool": "Short course yards",
+    "text": "400 swim\n100 stroke\n6x50 drill/swim 1:00\n200 free build by 50\n\n6x100 free 1:40\n    1-2 drill/swim\n    3-4 bilateral breathing\n    5-6 50 easy/50 fast\n\n8x50 kick 1:10 (odd build, even steady)\n\n5x150 free 2:25, descend 1-5\n5x100 free 1:35 (1 strong, 1 moderate, repeat; last fast)\n10x50 free :55 (2 moderate, 3 fast, repeat)\n\n200 easy"
+  },
+  {
+    "date": "2027-01-30",
+    "totalDistance": "3,600 meters",
+    "pool": "Long course meters",
+    "text": "300 swim\n100 stroke\n4x50 drill/swim 1:05\n200 free build by 50\n\n6x100 free 1:50\n    1-2 drill/swim\n    3-4 bilateral breathing\n    5-6 50 easy/50 fast\n\n8x50 kick 1:15 (odd build, even steady)\n\n4x150 free 2:40, descend 1-4\n5x100 free 1:45 (1 strong, 1 moderate, repeat; last fast)\n10x50 free 1:00 (2 moderate, 3 fast, repeat)\n\n200 easy"
+  },
+  {
+    "date": "2027-01-31",
+    "totalDistance": "3,900 yards",
+    "pool": "Short course yards",
+    "text": "300 free\n4x100 1:50 (odd breast/free, even back/breast)\n200 free\n\n8x75 stroke 1:30 (2 of each in IM order)\n\n4x250 free 3:40, descend 1-4\n100 easy\n\n8x125 free\n    1-4 1:55, even pace\n    5-8 1:45, strong pace\n\n8x25 choice :40, quick breakout and clean first stroke\n100 cool down"
+  },
+  {
+    "date": "2027-01-31",
+    "totalDistance": "3,600 meters",
+    "pool": "Long course meters",
+    "text": "200 free\n4x100 2:00 (odd breast/free, even back/breast)\n200 free\n\n12x50 stroke 1:05 (3 of each in IM order)\n\n4x250 free 4:05, descend 1-4\n100 easy\n\n8x100 free\n    1-4 1:45, even pace\n    5-8 1:35, strong pace\n\n4x50 choice 1:10, quick breakout and clean first stroke, easy after 25\n100 cool down"
   }
 ]
